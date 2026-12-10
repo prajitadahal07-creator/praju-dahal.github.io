@@ -1,0 +1,322 @@
+&lt;!DOCTYPE html&gt;
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Praju Dahal | Professional Portfolio</title>
+
+<style>
+:root {
+  --navy: #0f172a;
+  --teal: #0d9488;
+  --light: #f8fafc;
+  --gray: #475569;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 100px;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: var(--light);
+  color: var(--navy);
+  line-height: 1.7;
+}
+
+nav {
+  background: var(--navy);
+  padding: 18px 6%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-right: 15px;
+  font-size: 14px;
+}
+
+nav a:hover {
+  color: #5eead4;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+  color: #5eead4;
+}
+
+.hero {
+  background: var(--navy);
+  color: white;
+  padding: 100px 8%;
+}
+
+.hero h1 {
+  font-size: clamp(36px, 6vw, 64px);
+  line-height: 1.2;
+  margin: 15px 0;
+}
+
+.eyebrow {
+  color: #5eead4;
+  letter-spacing: 3px;
+  font-size: 13px;
+}
+
+.hero p {
+  color: #cbd5e1;
+  max-width: 650px;
+}
+
+.button {
+  display: inline-block;
+  background: var(--teal);
+  color: white;
+  text-decoration: none;
+  padding: 12px 24px;
+  border-radius: 6px;
+  margin-top: 15px;
+}
+
+.button:hover {
+  background: #0f766e;
+}
+
+section {
+  max-width: 1100px;
+  margin: auto;
+  padding: 55px 6%;
+}
+
+h2 {
+  font-size: 30px;
+  border-left: 4px solid var(--teal);
+  padding-left: 15px;
+}
+
+.card {
+  background: white;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 26px;
+  transition: transform 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+}
+
+.metrics, .skills {
+  display: grid;
+  grid-template-columns: repeat(
+    auto-fit, minmax(140px, 1fr)
+  );
+  gap: 16px;
+  margin: 25px 0;
+}
+
+.metric {
+  background: #f1f5f9;
+  border-radius: 8px;
+  padding: 18px;
+}
+
+.metric strong {
+  display: block;
+  font-size: 28px;
+  color: var(--teal);
+}
+
+.skill {
+  background: #e2e8f0;
+  border-radius: 6px;
+  padding: 12px;
+  text-align: center;
+}
+
+details {
+  margin: 15px 0;
+  padding: 12px;
+  border-radius: 6px;
+  background: #f1f5f9;
+}
+
+summary {
+  cursor: pointer;
+  font-weight: bold;
+}
+
+footer {
+  text-align: center;
+  background: var(--navy);
+  color: #cbd5e1;
+  padding: 30px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .card { transition: none; }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+  <div class="logo">PD.</div>
+  <div>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#skills">Skills</a>
+    <a href="#credentials">Credentials</a>
+  </div>
+</nav>
+
+<header class="hero" id="home">
+  <div class="eyebrow">
+    BUSINESS • ANALYTICS • TECHNOLOGY
+  </div>
+
+  <h1>Hi, I'm Praju Dahal.</h1>
+
+  <p>
+    Turning data into insights and ideas into solutions.
+  </p>
+
+  <p>
+    Passionate about business, technology, analytical
+    problem-solving, and continuous professional growth.
+  </p>
+
+  <a class="button" href="#projects">
+    Explore My Work
+  </a>
+</header>
+
+<section id="about">
+  <h2>About Me</h2>
+
+  <p>
+    I am a motivated Information System and Analytics student interested in business,
+    analytics, and technology. I enjoy applying analytical
+    thinking and practical skills to solve problems,
+    uncover meaningful insights, and support informed
+    business decisions.
+  </p>
+
+  <p>
+    This portfolio showcases my independent projects,
+    technical competencies, and
+    professional development.
+  </p>
+</section>
+
+<section id="projects">
+  <h2>Featured Projects</h2>
+
+  <div class="card">
+    <h3>E-Commerce Business Analytics Dashboard</h3>
+
+    <p>
+      Independently developed an end-to-end analytics
+      project using Microsoft Excel and Power BI to
+      evaluate sales, inventory, customer behavior,
+      and business performance.
+    </p>
+
+    <div class="metrics">
+      <div class="metric">
+        <strong>$13.84M</strong>
+        Revenue analyzed
+      </div>
+
+      <div class="metric">
+        <strong>17</strong>
+        DAX measures
+      </div>
+
+      <div class="metric">
+        <strong>5</strong>
+        Dashboard pages
+      </div>
+
+      <div class="metric">
+        <strong>4</strong>
+        Datasets processed
+      </div>
+    </div>
+
+    <details>
+      <summary>Explore Project Details</summary>
+
+      <ul>
+        <li>Data cleaning and validation using Excel.</li>
+        <li>Data transformation using Power Query.</li>
+        <li>Five tables and six active relationships.</li>
+        <li>Interactive dashboards and business KPIs.</li>
+        <li>Customer segmentation and sales analysis.</li>
+      </ul>
+    </details>
+
+    <p>
+      <strong>Tools:</strong>
+      Excel, Power BI, DAX, Power Query
+    </p>
+
+    <a class="button"
+       href="https://github.com/prajitadahal07-creator/Ecommerce-PowerBI-Dashboard">
+      View Full Project
+    </a>
+  </div>
+</section>
+
+<section id="skills">
+  <h2>Technical Skills</h2>
+
+  <div class="skills">
+    <div class="skill">Microsoft Excel</div>
+    <div class="skill">Microsoft Power BI</div>
+    <div class="skill">DAX</div>
+    <div class="skill">Power Query</div>
+    <div class="skill">Data Modeling</div>
+    <div class="skill">Data Visualization</div>
+    <div class="skill">Business Analytics</div>
+    <div class="skill">Data Validation</div>
+  </div>
+</section>
+
+<section id="credentials">
+  <h2>Certifications &amp; Professional Development</h2>
+
+  <p>
+    Committed to continuous learning and developing
+    practical professional skills through coursework,
+    independent projects, and online training.
+  </p>
+</section>
+
+<footer>
+  <p>Praju Dahal | Professional Portfolio</p>
+  <a href="#home" style="color:#5eead4">
+    Back to Top ↑
+  </a>
+</footer>
+
+</body>
+</html>
