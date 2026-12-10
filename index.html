@@ -10,7 +10,7 @@
 <title>Praju Dahal | Professional Portfolio</title>
 
 <meta name="description"
-      content="Praju Dahal's professional portfolio showcasing experience in business, enterprise systems, technology, and analytics.">
+      content="Praju Dahal | Business, Technology, Enterprise Systems and Analytics Portfolio">
 
 <style>
 
@@ -28,7 +28,7 @@
 
 html {
     scroll-behavior: smooth;
-    scroll-padding-top: 120px;
+    scroll-padding-top: 100px;
 }
 
 body {
@@ -43,7 +43,7 @@ body {
 
 nav {
     background: var(--navy);
-    padding: 18px 6%;
+    padding: 18px 7%;
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -64,13 +64,13 @@ nav {
 .nav-links {
     display: flex;
     flex-wrap: wrap;
-    gap: 16px;
+    gap: 20px;
 }
 
 .nav-links a {
     color: white;
     text-decoration: none;
-    font-size: 13px;
+    font-size: 14px;
 }
 
 .nav-links a:hover {
@@ -82,7 +82,7 @@ nav {
 .hero {
     background: var(--navy);
     color: white;
-    padding: 100px 8%;
+    padding: 85px 8%;
 }
 
 .hero-content {
@@ -93,26 +93,26 @@ nav {
 .eyebrow {
     color: #5eead4;
     letter-spacing: 3px;
-    font-size: 13px;
+    font-size: 12px;
     font-weight: 600;
 }
 
 .hero h1 {
     font-size: clamp(36px, 6vw, 64px);
     line-height: 1.2;
-    margin: 20px 0;
+    margin: 18px 0;
 }
 
 .hero h2 {
     color: #5eead4;
-    font-size: clamp(20px, 3vw, 30px);
+    font-size: clamp(20px, 3vw, 28px);
     border: none;
     padding: 0;
 }
 
 .hero p {
     color: #cbd5e1;
-    max-width: 750px;
+    max-width: 680px;
     font-size: 17px;
 }
 
@@ -128,7 +128,7 @@ nav {
     background: var(--teal);
     color: white;
     text-decoration: none;
-    padding: 12px 24px;
+    padding: 11px 22px;
     border-radius: 6px;
     font-weight: 600;
     font-size: 14px;
@@ -144,7 +144,7 @@ nav {
     border: 1px solid #5eead4;
     color: #5eead4;
     text-decoration: none;
-    padding: 12px 24px;
+    padding: 11px 22px;
     border-radius: 6px;
     font-weight: 600;
     font-size: 14px;
@@ -159,18 +159,14 @@ nav {
 section {
     max-width: 1150px;
     margin: auto;
-    padding: 45px 6%;
+    padding: 35px 6%;
 }
 
 h2 {
-    font-size: 29px;
+    font-size: 28px;
     border-left: 4px solid var(--teal);
     padding-left: 15px;
-    margin-bottom: 25px;
-}
-
-h3 {
-    line-height: 1.4;
+    margin-bottom: 20px;
 }
 
 .section-description {
@@ -178,128 +174,14 @@ h3 {
     margin-bottom: 25px;
 }
 
-.card {
-    background: white;
-    border: 1px solid var(--border);
-    border-radius: 12px;
-    padding: 25px;
-}
-
-.muted {
-    color: var(--gray);
-}
-
-.date {
-    color: var(--gray);
-    font-size: 14px;
-}
-
-/* PROFESSIONAL HIGHLIGHTS */
-
-.highlights {
-    display: grid;
-    grid-template-columns: repeat(
-        auto-fit, minmax(150px, 1fr)
-    );
-    gap: 18px;
-}
-
-.highlight {
-    background: white;
-    border: 1px solid var(--border);
-    border-radius: 10px;
-    padding: 22px;
-    text-align: center;
-}
-
-.highlight strong {
-    display: block;
-    color: var(--teal);
-    font-size: 30px;
-}
-
-.highlight span {
-    color: var(--gray);
-    font-size: 13px;
-}
-
-/* EDUCATION */
-
-.education-card {
-    border-left: 4px solid var(--teal);
-}
-
-.education-card h3 {
-    font-size: 23px;
-    margin: 0 0 8px;
-}
-
-.degree {
-    font-size: 17px;
+.text-link {
+    color: #0f766e;
     font-weight: 600;
+    text-decoration: none;
 }
 
-.coursework {
-    background: #f1f5f9;
-    border-radius: 8px;
-    padding: 15px;
-    margin-top: 18px;
-}
-
-/* EXPERIENCE */
-
-.experience-card {
-    background: white;
-    border: 1px solid var(--border);
-    border-left: 4px solid var(--teal);
-    border-radius: 10px;
-    padding: 25px;
-    margin-bottom: 20px;
-}
-
-.experience-card h3 {
-    font-size: 21px;
-    margin: 0 0 5px;
-}
-
-.company {
-    color: var(--teal);
-    font-weight: 600;
-}
-
-.experience-card ul {
-    padding-left: 20px;
-}
-
-.experience-card li {
-    margin-bottom: 10px;
-}
-
-.impact-grid {
-    display: grid;
-    grid-template-columns: repeat(
-        auto-fit, minmax(140px, 1fr)
-    );
-    gap: 15px;
-    margin: 22px 0;
-}
-
-.impact {
-    background: #f0fdfa;
-    padding: 18px;
-    border-radius: 8px;
-    text-align: center;
-}
-
-.impact strong {
-    display: block;
-    font-size: 27px;
-    color: var(--teal);
-}
-
-.impact span {
-    font-size: 13px;
-    color: var(--gray);
+.text-link:hover {
+    text-decoration: underline;
 }
 
 /* PROJECT CARDS */
@@ -331,7 +213,8 @@ h3 {
 .project-image {
     width: 100%;
     aspect-ratio: 16/9;
-    object-fit: cover;
+    object-fit: contain;
+    background: #f1f5f9;
     display: block;
     border-bottom: 1px solid var(--border);
 }
@@ -341,7 +224,7 @@ h3 {
 }
 
 .project-type {
-    color: var(--teal);
+    color: #0f766e;
     font-size: 12px;
     font-weight: 600;
     letter-spacing: 1px;
@@ -349,6 +232,7 @@ h3 {
 
 .project-content h3 {
     font-size: 22px;
+    line-height: 1.4;
     margin: 10px 0;
 }
 
@@ -357,7 +241,7 @@ h3 {
     color: var(--gray);
 }
 
-/* TAGS */
+/* SKILL TAGS */
 
 .tags {
     display: flex;
@@ -374,31 +258,33 @@ h3 {
     font-size: 12px;
 }
 
-/* SKILLS */
+/* CORE COMPETENCIES */
 
-.skills-grid {
+.competency-grid {
     display: grid;
     grid-template-columns: repeat(
-        auto-fit, minmax(min(100%, 300px), 1fr)
+        auto-fit, minmax(min(100%, 220px), 1fr)
     );
-    gap: 20px;
+    gap: 16px;
 }
 
-.skill-card {
+.competency {
     background: white;
     border: 1px solid var(--border);
-    border-radius: 10px;
-    padding: 24px;
+    border-top: 3px solid var(--teal);
+    border-radius: 8px;
+    padding: 20px;
 }
 
-.skill-card h3 {
-    color: var(--teal);
-    margin-top: 0;
-    font-size: 19px;
+.competency h3 {
+    font-size: 17px;
+    margin: 0 0 10px;
 }
 
-.skill-card .tags {
-    margin-bottom: 0;
+.competency p {
+    color: var(--gray);
+    font-size: 14px;
+    margin: 0;
 }
 
 /* ACHIEVEMENTS */
@@ -406,26 +292,25 @@ h3 {
 .achievement {
     background: white;
     border: 1px solid var(--border);
-    border-left: 4px solid var(--teal);
+    border-left: 4px solid #ca8a04;
     border-radius: 10px;
     padding: 24px;
-    margin-bottom: 18px;
-}
-
-.achievement h3 {
-    margin-top: 0;
-    margin-bottom: 8px;
-}
-
-.first-place {
-    border-left-color: #ca8a04;
 }
 
 .award-label {
     color: #a16207;
-    font-weight: bold;
     font-size: 12px;
+    font-weight: bold;
     letter-spacing: 1px;
+}
+
+.achievement h3 {
+    margin: 8px 0;
+}
+
+.date {
+    color: var(--gray);
+    font-size: 13px;
 }
 
 /* CONTACT */
@@ -433,8 +318,8 @@ h3 {
 .contact-section {
     background: var(--navy);
     color: white;
-    margin-top: 45px;
-    padding: 65px 8%;
+    margin-top: 40px;
+    padding: 50px 8%;
     text-align: center;
 }
 
@@ -464,7 +349,7 @@ footer {
     background: #020617;
     color: #cbd5e1;
     text-align: center;
-    padding: 25px;
+    padding: 20px;
     font-size: 13px;
 }
 
@@ -478,7 +363,7 @@ footer a {
 @media (max-width: 600px) {
 
     html {
-        scroll-padding-top: 155px;
+        scroll-padding-top: 150px;
     }
 
     nav {
@@ -486,7 +371,7 @@ footer a {
     }
 
     .nav-links {
-        gap: 10px;
+        gap: 12px;
     }
 
     .nav-links a {
@@ -494,29 +379,19 @@ footer a {
     }
 
     .hero {
-        padding: 65px 6%;
+        padding: 60px 6%;
     }
 
     section {
-        padding: 35px 6%;
+        padding: 28px 6%;
     }
 
     h2 {
-        font-size: 25px;
+        font-size: 24px;
     }
 
     .project-card {
         max-width: 100%;
-    }
-
-    .highlights {
-        grid-template-columns: repeat(2, 1fr);
-    }
-
-    .experience-card,
-    .card,
-    .skill-card {
-        padding: 20px;
     }
 }
 
@@ -548,12 +423,9 @@ footer a {
 
         <a href="#home">Home</a>
         <a href="#about">About</a>
-        <a href="#education">Education</a>
-        <a href="#experience">Experience</a>
         <a href="#projects">Projects</a>
         <a href="#skills">Skills</a>
         <a href="#achievements">Achievements</a>
-        <a href="#credentials">Credentials</a>
         <a href="#contact">Contact</a>
 
     </div>
@@ -561,7 +433,7 @@ footer a {
 </nav>
 
 
-<!-- HERO SECTION -->
+<!-- PROFESSIONAL INTRODUCTION -->
 
 <header class="hero" id="home">
 
@@ -573,19 +445,15 @@ footer a {
 
         <h1>Hi, I'm Praju Dahal.</h1>
 
-        <h2>Connecting Business, Technology &amp; People.</h2>
+        <h2>
+            Connecting Business, Technology &amp; People.
+        </h2>
 
         <p>
             Information Systems and Analytics student
             at Rowan University with experience in
             enterprise systems, HRIS, business analytics,
             and strategic problem-solving.
-        </p>
-
-        <p>
-            Driven by curiosity, continuous learning,
-            and a passion for creating meaningful
-            business solutions through technology.
         </p>
 
         <div class="buttons">
@@ -603,6 +471,8 @@ footer a {
 
             </a>
 
+            <!-- RESUME BUTTON WILL BE ADDED HERE -->
+
         </div>
 
     </div>
@@ -610,322 +480,21 @@ footer a {
 </header>
 
 
-<!-- PROFESSIONAL HIGHLIGHTS -->
-
-<section aria-label="Professional Highlights">
-
-    <div class="highlights">
-
-        <div class="highlight">
-            <strong>3.838</strong>
-            <span>Academic GPA</span>
-        </div>
-
-        <div class="highlight">
-            <strong>2027</strong>
-            <span>Expected Graduation</span>
-        </div>
-
-        <div class="highlight">
-            <strong>1st Place</strong>
-            <span>Strategic Case Competition</span>
-        </div>
-
-        <div class="highlight">
-            <strong>HRIS</strong>
-            <span>Corporate Internship Experience</span>
-        </div>
-
-    </div>
-
-</section>
-
-
-<!-- ABOUT ME -->
+<!-- BRIEF ABOUT ME -->
 
 <section id="about">
 
     <h2>About Me</h2>
 
     <p>
-        I am an Information Systems and Analytics student
-        at Rowan University, with academic interests in
-        business analytics, enterprise technology,
-        and organizational improvement.
+        I am passionate about solving business challenges
+        through technology, analytical thinking, and
+        continuous learning. My background combines
+        enterprise systems experience, business operations,
+        and hands-on analytical projects.
     </p>
 
-    <p>
-        Through my HRIS internship at Penske Truck Leasing,
-        I gained hands-on experience with enterprise
-        applications, system configuration analysis,
-        technical documentation, data governance,
-        and user access management.
-    </p>
-
-    <p>
-        My university employment and participation in
-        business case competitions have strengthened
-        my communication, collaboration, critical thinking,
-        and problem-solving abilities.
-    </p>
-
-    <p>
-        I enjoy understanding complex business challenges,
-        exploring technology-driven solutions, and
-        transforming information into meaningful insights.
-        I am committed to continuous learning and building
-        a career where I can contribute to both business
-        and technological success.
-    </p>
-
-</section>
-
-
-<!-- EDUCATION -->
-
-<section id="education">
-
-    <h2>Education</h2>
-
-    <div class="card education-card">
-
-        <h3>Rowan University</h3>
-
-        <div class="date">
-            Glassboro, New Jersey |
-            Expected May 2027
-        </div>
-
-        <p class="degree">
-            Bachelor of Science in Information System
-            and Analytics
-        </p>
-
-        <p>
-            Concentration in Honors Studies
-            <br>
-            Certificate of Undergraduate Study
-            (CUGS) in Business Analytics
-        </p>
-
-        <p>
-            <strong>GPA:</strong> 3.838 / 4.0
-        </p>
-
-        <div class="coursework">
-
-            <strong>Relevant Coursework</strong>
-
-            <div class="tags">
-
-                <span class="tag">Business Analytics</span>
-
-                <span class="tag">Database System Design</span>
-
-                <span class="tag">Business Intelligence</span>
-
-                <span class="tag">Data Mining</span>
-
-            </div>
-
-        </div>
-
-    </div>
-
-</section>
-
-
-<!-- PROFESSIONAL EXPERIENCE -->
-
-<section id="experience">
-
-    <h2>Professional Experience</h2>
-
-    <p class="section-description">
-        Experience across enterprise technology,
-        human resources information systems,
-        customer service, and business operations.
-    </p>
-
-
-    <!-- PENSKE INTERNSHIP -->
-
-    <article class="experience-card">
-
-        <h3>HRIS Intern</h3>
-
-        <div class="company">
-            Penske Truck Leasing
-        </div>
-
-        <div class="date">
-            Reading, Pennsylvania |
-            May 2026 – August 2026
-        </div>
-
-        <p>
-            Supported enterprise HR systems administration,
-            configuration documentation, data governance,
-            and operational processes within the HRIS team.
-        </p>
-
-        <div class="impact-grid">
-
-            <div class="impact">
-
-                <strong>100+</strong>
-
-                <span>Oracle HCM Redwood pages analyzed
-                      and documented</span>
-
-            </div>
-
-            <div class="impact">
-
-                <strong>500+</strong>
-
-                <span>HR associates onboarded to a
-                      data governance site</span>
-
-            </div>
-
-            <div class="impact">
-
-                <strong>10+</strong>
-
-                <span>Intern engagement events
-                      collaboratively supported</span>
-
-            </div>
-
-        </div>
-
-        <ul>
-
-            <li>
-                Analyzed and documented business rules,
-                field-level overrides, and workflow
-                configurations within Oracle HCM Cloud.
-            </li>
-
-            <li>
-                Developed a standardized documentation
-                framework adopted by the HRIS team to
-                support consistency, audit-readiness,
-                and knowledge sharing.
-            </li>
-
-            <li>
-                Administered SharePoint access and
-                supported ongoing user provisioning
-                for HR associates.
-            </li>
-
-            <li>
-                Gained exposure to employee lifecycle
-                transactions and integrations through
-                collaboration with HRIS professionals.
-            </li>
-
-        </ul>
-
-        <div class="tags">
-
-            <span class="tag">Oracle HCM Cloud</span>
-            <span class="tag">Redwood UI</span>
-            <span class="tag">SharePoint</span>
-            <span class="tag">HRIS</span>
-            <span class="tag">Data Governance</span>
-            <span class="tag">Technical Documentation</span>
-
-        </div>
-
-    </article>
-
-
-    <!-- RECREATION CENTER -->
-
-    <article class="experience-card">
-
-        <h3>Main Office Assistant</h3>
-
-        <div class="company">
-            Rowan University – Recreation Center
-        </div>
-
-        <div class="date">
-            Glassboro, New Jersey |
-            September 2024 – Present
-        </div>
-
-        <ul>
-
-            <li>
-                Support daily facility operations,
-                member access verification, and
-                customer inquiries.
-            </li>
-
-            <li>
-                Process membership, equipment,
-                locker rental, and registration
-                payments while maintaining
-                transaction accuracy.
-            </li>
-
-        </ul>
-
-        <div class="tags">
-
-            <span class="tag">Business Operations</span>
-            <span class="tag">Customer Service</span>
-            <span class="tag">Transaction Processing</span>
-
-        </div>
-
-    </article>
-
-
-    <!-- STUDENT CENTER -->
-
-    <article class="experience-card">
-
-        <h3>Information Service Specialist</h3>
-
-        <div class="company">
-            Rowan University – Chamberlain Student Center
-        </div>
-
-        <div class="date">
-            Glassboro, New Jersey |
-            January 2024 – Present
-        </div>
-
-        <ul>
-
-            <li>
-                Maintain accurate service request
-                records through ServiceNow.
-            </li>
-
-            <li>
-                Resolve student and staff inquiries
-                and coordinate equipment rentals
-                and ticket sales.
-            </li>
-
-        </ul>
-
-        <div class="tags">
-
-            <span class="tag">ServiceNow</span>
-            <span class="tag">Service Request Management</span>
-            <span class="tag">Communication</span>
-            <span class="tag">Operational Support</span>
-
-        </div>
-
-    </article>
+    <!-- DETAILED ABOUT ME PAGE LINK WILL BE ADDED HERE -->
 
 </section>
 
@@ -937,8 +506,8 @@ footer a {
     <h2>Featured Projects</h2>
 
     <p class="section-description">
-        A selection of my independent and academic work
-        across business, technology, and analytics.
+        Exploring real-world business challenges through
+        technology, analytics, and practical solutions.
     </p>
 
     <div class="project-grid">
@@ -968,7 +537,7 @@ footer a {
                 <h3>E-Commerce Business Analytics</h3>
 
                 <p class="project-description">
-                    Analyzed $13.84M in revenue to uncover
+                    Analyzed $13.84M in revenue to identify
                     sales trends, customer behavior,
                     product demand, and strategic
                     business opportunities.
@@ -992,7 +561,7 @@ footer a {
         </article>
 
 
-        <!-- ADD FUTURE PROJECTS HERE -->
+        <!-- ADD COMPLETED FUTURE PROJECTS HERE -->
 
 
     </div>
@@ -1000,137 +569,71 @@ footer a {
 </section>
 
 
-<!-- PROFESSIONAL AND TECHNICAL SKILLS -->
+<!-- CORE COMPETENCIES -->
 
 <section id="skills">
 
-    <h2>Professional &amp; Technical Skills</h2>
+    <h2>Core Competencies</h2>
 
-    <p class="section-description">
-        A combination of enterprise technology,
-        analytical, programming, and business
-        operations capabilities.
-    </p>
+    <div class="competency-grid">
 
-    <div class="skills-grid">
-
-
-        <!-- ENTERPRISE SYSTEMS -->
-
-        <div class="skill-card">
+        <article class="competency">
 
             <h3>Enterprise Systems</h3>
 
-            <div class="tags">
+            <p>
+                Oracle HCM Cloud, HRIS, ServiceNow,
+                SharePoint and Jira.
+            </p>
 
-                <span class="tag">Oracle HCM Cloud</span>
-                <span class="tag">Redwood UI</span>
-                <span class="tag">Visual Builder Studio</span>
-                <span class="tag">ServiceNow</span>
-                <span class="tag">SharePoint</span>
-                <span class="tag">Jira</span>
+        </article>
 
-            </div>
+        <article class="competency">
 
-        </div>
+            <h3>Business Analytics</h3>
 
+            <p>
+                Power BI, Excel, DAX, Power Query,
+                data modeling and visualization.
+            </p>
 
-        <!-- ANALYTICS -->
+        </article>
 
-        <div class="skill-card">
-
-            <h3>Analytics &amp; Business Intelligence</h3>
-
-            <div class="tags">
-
-                <span class="tag">Microsoft Power BI</span>
-                <span class="tag">Microsoft Excel</span>
-                <span class="tag">Power Query</span>
-                <span class="tag">DAX</span>
-                <span class="tag">Data Modeling</span>
-                <span class="tag">Data Visualization</span>
-                <span class="tag">Dashboard Development</span>
-                <span class="tag">Data Validation</span>
-                <span class="tag">Reporting</span>
-
-            </div>
-
-        </div>
-
-
-        <!-- PROGRAMMING -->
-
-        <div class="skill-card">
+        <article class="competency">
 
             <h3>Programming &amp; Databases</h3>
 
-            <div class="tags">
+            <p>
+                SQL, Python, Java and relational
+                database concepts.
+            </p>
 
-                <span class="tag">SQL</span>
-                <span class="tag">Python</span>
-                <span class="tag">Java</span>
+        </article>
 
-            </div>
+        <article class="competency">
 
-        </div>
+            <h3>Business &amp; Strategy</h3>
 
+            <p>
+                Business analysis, data governance,
+                process documentation and
+                strategic problem-solving.
+            </p>
 
-        <!-- BUSINESS SYSTEMS -->
-
-        <div class="skill-card">
-
-            <h3>Business Systems &amp; Operations</h3>
-
-            <div class="tags">
-
-                <span class="tag">HRIS Administration</span>
-                <span class="tag">Data Governance</span>
-                <span class="tag">Access Provisioning</span>
-                <span class="tag">Business Analysis</span>
-                <span class="tag">Technical Documentation</span>
-                <span class="tag">Service Request Management</span>
-                <span class="tag">Standard Operating Procedures</span>
-
-            </div>
-
-        </div>
-
-
-        <!-- PROFESSIONAL SKILLS -->
-
-        <div class="skill-card">
-
-            <h3>Professional Skills</h3>
-
-            <div class="tags">
-
-                <span class="tag">Critical Thinking</span>
-                <span class="tag">Problem-Solving</span>
-                <span class="tag">Communication</span>
-                <span class="tag">Team Collaboration</span>
-                <span class="tag">Strategic Thinking</span>
-                <span class="tag">Presentation Skills</span>
-                <span class="tag">Attention to Detail</span>
-
-            </div>
-
-        </div>
+        </article>
 
     </div>
 
 </section>
 
 
-<!-- ACHIEVEMENTS -->
+<!-- SELECTED ACHIEVEMENTS -->
 
 <section id="achievements">
 
-    <h2>Achievements &amp; Competitions</h2>
+    <h2>Selected Achievements</h2>
 
-
-    <!-- FIRST PLACE -->
-
-    <article class="achievement first-place">
+    <article class="achievement">
 
         <div class="award-label">
             FIRST PLACE WINNER
@@ -1144,72 +647,20 @@ footer a {
 
         <p>
             Collaborated with a team to analyze Fulton Bank's
-            customer retention challenges and presented
+            customer retention challenges and present
             strategic recommendations to improve
             customer loyalty.
         </p>
 
-        <div class="tags">
-
-            <span class="tag">Business Strategy</span>
-            <span class="tag">Customer Retention</span>
-            <span class="tag">Business Analysis</span>
-            <span class="tag">Team Collaboration</span>
-
-        </div>
-
-    </article>
-
-
-    <!-- VIRTUA HEALTH -->
-
-    <article class="achievement">
-
-        <h3>Virtua Health Case Study Competition</h3>
-
-        <div class="date">
-            Rowan University | October 2024
-        </div>
-
-        <p>
-            Collaborated with a team to analyze a real-world
-            healthcare IT case study, identify operational
-            inefficiencies, and present technology-driven
-            solutions to industry professionals.
-        </p>
-
-        <div class="tags">
-
-            <span class="tag">Healthcare IT</span>
-            <span class="tag">Process Improvement</span>
-            <span class="tag">Problem-Solving</span>
-            <span class="tag">Presentation</span>
-
-        </div>
+        <!-- ACHIEVEMENTS PAGE LINK WILL BE ADDED HERE -->
 
     </article>
 
 </section>
 
 
-<!-- CERTIFICATIONS -->
-
-<section id="credentials">
-
-    <h2>Certifications &amp; Professional Development</h2>
-
-    <p>
-        Committed to continuous learning and developing
-        practical professional skills through academic
-        coursework, independent projects, professional
-        experience, and online training.
-    </p>
-
-
-    <!-- ADD PROFESSIONAL CREDENTIALS HERE -->
-
-
-</section>
+<!-- PROFESSIONAL DEVELOPMENT SECTION
+     WILL BE ADDED WHEN CREDENTIALS PAGE IS READY -->
 
 
 <!-- CONTACT -->
@@ -1219,14 +670,9 @@ footer a {
     <h2>Let's Connect</h2>
 
     <p>
-        I am interested in professional opportunities
-        across business, technology, enterprise systems,
-        and analytics.
-    </p>
-
-    <p>
-        I welcome opportunities to connect, collaborate,
-        and learn from professionals across industries.
+        Open to professional opportunities,
+        collaboration, and meaningful connections
+        across business and technology.
     </p>
 
     <div class="contact-links">
@@ -1267,10 +713,6 @@ footer a {
 
     <p>
         Praju Dahal | Professional Portfolio
-    </p>
-
-    <p>
-        Business • Technology • Analytics
     </p>
 
     <a href="#home">
