@@ -1,599 +1,485 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
+
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+
 <title>Praju Dahal | Professional Portfolio</title>
 
 <style>
+
 :root {
-  --navy: #0f172a;
-  --teal: #0d9488;
-  --light: #f8fafc;
-  --gray: #475569;
+    --navy: #0f172a;
+    --teal: #0d9488;
+    --light: #f8fafc;
+    --gray: #475569;
 }
 
 * {
-  box-sizing: border-box;
+    box-sizing: border-box;
 }
 
 html {
-  scroll-behavior: smooth;
-  scroll-padding-top: 100px;
+    scroll-behavior: smooth;
+    scroll-padding-top: 100px;
 }
 
 body {
-  margin: 0;
-  font-family: Arial, sans-serif;
-  background: var(--light);
-  color: var(--navy);
-  line-height: 1.7;
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: var(--light);
+    color: var(--navy);
+    line-height: 1.7;
 }
 
+/* NAVIGATION */
+
 nav {
-  background: var(--navy);
-  padding: 18px 6%;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 12px;
-  position: sticky;
-  top: 0;
-  z-index: 10;
+    background: var(--navy);
+    padding: 18px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    position: sticky;
+    top: 0;
+    z-index: 10;
 }
 
 nav a {
-  color: white;
-  text-decoration: none;
-  margin-right: 15px;
-  font-size: 14px;
+    color: white;
+    text-decoration: none;
+    margin-right: 15px;
+    font-size: 14px;
 }
 
 nav a:hover {
-  color: #5eead4;
+    color: #5eead4;
 }
 
 .logo {
-  font-size: 24px;
-  font-weight: bold;
-  color: #5eead4;
+    font-size: 24px;
+    font-weight: bold;
+    color: #5eead4;
 }
 
+/* HERO SECTION */
+
 .hero {
-  background: var(--navy);
-  color: white;
-  padding: 100px 8%;
+    background: var(--navy);
+    color: white;
+    padding: 100px 8%;
 }
 
 .hero h1 {
-  font-size: clamp(36px, 6vw, 64px);
-  line-height: 1.2;
-  margin: 15px 0;
+    font-size: clamp(36px, 6vw, 64px);
+    line-height: 1.2;
+    margin: 15px 0;
 }
 
 .eyebrow {
-  color: #5eead4;
-  letter-spacing: 3px;
-  font-size: 13px;
+    color: #5eead4;
+    letter-spacing: 3px;
+    font-size: 13px;
 }
 
 .hero p {
-  color: #cbd5e1;
-  max-width: 650px;
+    color: #cbd5e1;
+    max-width: 650px;
 }
 
 .button {
-  display: inline-block;
-  background: var(--teal);
-  color: white;
-  text-decoration: none;
-  padding: 12px 24px;
-  border-radius: 6px;
-  margin-top: 15px;
+    display: inline-block;
+    background: var(--teal);
+    color: white;
+    text-decoration: none;
+    padding: 12px 24px;
+    border-radius: 6px;
+    margin-top: 15px;
+    font-weight: 600;
+    transition: background 0.2s;
 }
 
 .button:hover {
-  background: #0f766e;
+    background: #0f766e;
 }
 
+/* GENERAL SECTIONS */
+
 section {
-  max-width: 1100px;
-  margin: auto;
-  padding: 55px 6%;
+    max-width: 1100px;
+    margin: auto;
+    padding: 55px 6%;
 }
 
 h2 {
-  font-size: 30px;
-  border-left: 4px solid var(--teal);
-  padding-left: 15px;
+    font-size: 30px;
+    border-left: 4px solid var(--teal);
+    padding-left: 15px;
 }
 
-.card {
-  background: white;
-  border: 1px solid #e2e8f0;
-  border-radius: 12px;
-  padding: 26px;
-  transition: transform 0.2s;
+.section-description {
+    color: var(--gray);
+    margin-bottom: 25px;
 }
 
-.card:hover {
-  transform: translateY(-4px);
+/* PROJECT CARDS */
+
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(
+        auto-fit, minmax(min(100%, 300px), 1fr)
+    );
+    gap: 25px;
+    align-items: start;
 }
 
-.metrics, .skills {
-  display: grid;
-  grid-template-columns: repeat(
-    auto-fit, minmax(140px, 1fr)
-  );
-  gap: 16px;
-  margin: 25px 0;
+.project-card {
+    background: white;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    overflow: hidden;
+    max-width: 480px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+    transition: transform 0.2s, box-shadow 0.2s;
 }
 
-.metric {
-  background: #f1f5f9;
-  border-radius: 8px;
-  padding: 18px;
+.project-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.10);
 }
 
-.metric strong {
-  display: block;
-  font-size: 28px;
-  color: var(--teal);
+.project-image {
+    width: 100%;
+    aspect-ratio: 16/9;
+    object-fit: cover;
+    display: block;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.project-content {
+    padding: 22px;
+}
+
+.project-type {
+    color: var(--teal);
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+.project-content h3 {
+    color: var(--navy);
+    font-size: 22px;
+    line-height: 1.4;
+    margin: 10px 0;
+}
+
+.project-description {
+    font-size: 15px;
+    color: var(--gray);
+}
+
+.tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 18px 0;
+}
+
+.tag {
+    background: #f1f5f9;
+    color: #334155;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+}
+
+/* SKILLS */
+
+.skills {
+    display: grid;
+    grid-template-columns: repeat(
+        auto-fit, minmax(140px, 1fr)
+    );
+    gap: 16px;
+    margin: 25px 0;
 }
 
 .skill {
-  background: #e2e8f0;
-  border-radius: 6px;
-  padding: 12px;
-  text-align: center;
+    background: #e2e8f0;
+    border-radius: 6px;
+    padding: 12px;
+    text-align: center;
+    font-size: 14px;
 }
 
-details {
-  margin: 15px 0;
-  padding: 12px;
-  border-radius: 6px;
-  background: #f1f5f9;
-}
-
-summary {
-  cursor: pointer;
-  font-weight: bold;
-}
+/* FOOTER */
 
 footer {
-  text-align: center;
-  background: var(--navy);
-  color: #cbd5e1;
-  padding: 30px;
+    text-align: center;
+    background: var(--navy);
+    color: #cbd5e1;
+    padding: 30px;
+}
+
+footer a {
+    color: #5eead4;
+    text-decoration: none;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 600px) {
+
+    nav {
+        padding: 15px 5%;
+    }
+
+    nav a {
+        font-size: 12px;
+        margin-right: 10px;
+    }
+
+    .hero {
+        padding: 65px 6%;
+    }
+
+    section {
+        padding: 35px 6%;
+    }
+
+    h2 {
+        font-size: 25px;
+    }
+
+    .project-card {
+        max-width: 100%;
+    }
+
+    .skills {
+        grid-template-columns: repeat(2, 1fr);
+    }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  html { scroll-behavior: auto; }
-  .card { transition: none; }
+
+    html {
+        scroll-behavior: auto;
+    }
+
+    .project-card {
+        transition: none;
+    }
 }
+
 </style>
+
 </head>
 
 <body>
 
+<!-- NAVIGATION -->
+
 <nav>
-  <div class="logo">PD.</div>
-  <div>
-    <a href="#home">Home</a>
-    <a href="#about">About</a>
-    <a href="#projects">Projects</a>
-    <a href="#skills">Skills</a>
-    <a href="#credentials">Credentials</a>
-  </div>
+
+    <div class="logo">PD.</div>
+
+    <div>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#credentials">Credentials</a>
+    </div>
+
 </nav>
 
+
+<!-- HOME SECTION -->
+
 <header class="hero" id="home">
-  <div class="eyebrow">
-    BUSINESS • ANALYTICS • TECHNOLOGY
-  </div>
 
-  <h1>Hi, I'm Praju Dahal.</h1>
+    <div class="eyebrow">
+        BUSINESS • ANALYTICS • TECHNOLOGY
+    </div>
 
-  <p>
-    Turning data into insights and ideas into solutions.
-  </p>
+    <h1>Hi, I'm Praju Dahal.</h1>
 
-  <p>
-    Passionate about business, technology, analytical
-    problem-solving, and continuous professional growth.
-  </p>
+    <p>
+        Turning data into insights and ideas into solutions.
+    </p>
 
-  <a class="button" href="#projects">
-    Explore My Work
-  </a>
+    <p>
+        Passionate about business, technology, analytical
+        problem-solving, and continuous professional growth.
+    </p>
+
+    <a class="button" href="#projects">
+        Explore My Work
+    </a>
+
 </header>
 
+
+<!-- ABOUT ME -->
+
 <section id="about">
-  <h2>About Me</h2>
 
-  <p>
-    I am a motivated Information System and Analytics student interested in business,
-    analytics, and technology. I enjoy applying analytical
-    thinking and practical skills to solve problems,
-    uncover meaningful insights, and support informed
-    business decisions.
-  </p>
+    <h2>About Me</h2>
 
-  <p>
-    This portfolio showcases my independent projects,
-    technical competencies, and
-    professional development.
-  </p>
+    <p>
+        I am a motivated Information System and Analytics
+        student interested in business, analytics, and
+        technology. I enjoy applying analytical thinking
+        and practical skills to solve problems, uncover
+        meaningful insights, and support informed
+        business decisions.
+    </p>
+
+    <p>
+        This portfolio showcases my independent projects,
+        technical competencies, and professional
+        development.
+    </p>
+
 </section>
 
 
+<!-- FEATURED PROJECTS -->
 
 <section id="projects">
 
-  <h2>Featured Projects</h2>
+    <h2>Featured Projects</h2>
 
-  <p style="color:#64748B; margin-bottom:25px;">
-    A selection of my independent and academic work
-    across business, technology, and analytics.
-  </p>
-
-  <div style="display:grid;
-              grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));
-              gap:25px;">
-
-    <!-- PROJECT 01 -->
-
-    <article style="background:#FFFFFF;
-                    border:1px solid #E2E8F0;
-                    border-radius:12px;
-                    overflow:hidden;
-                    max-width:480px;
-                    box-shadow:0 4px 12px rgba(0,0,0,0.06);">
-
-      <a href="./ecommerce.html">
-
-        <img src="./executive-summary.png"
-             alt="E-Commerce Business Analytics Dashboard"
-             style="width:100%;
-                    aspect-ratio:16/9;
-                    object-fit:cover;
-                    display:block;"
-             loading="lazy">
-
-      </a>
-
-      <div style="padding:22px;">
-
-        <p style="color:#0D9488;
-                  font-size:12px;
-                  font-weight:600;
-                  letter-spacing:1px;">
-          INDEPENDENT PROJECT
-        </p>
-
-        <h3 style="color:#0F172A; margin:10px 0;">
-          E-Commerce Business Analytics
-        </h3>
-
-        <p style="font-size:15px; color:#475569;">
-          Analyzed $13.84M in revenue to uncover
-          sales trends, customer behavior, product
-          demand, and strategic business opportunities.
-        </p>
-
-        <div style="display:flex;
-                    flex-wrap:wrap;
-                    gap:8px;
-                    margin:18px 0;">
-
-          <span style="background:#F1F5F9;
-                       padding:5px 12px;
-                       border-radius:20px;
-                       font-size:12px;">
-            Power BI
-          </span>
-
-          <span style="background:#F1F5F9;
-                       padding:5px 12px;
-                       border-radius:20px;
-                       font-size:12px;">
-            Excel
-          </span>
-
-          <span style="background:#F1F5F9;
-                       padding:5px 12px;
-                       border-radius:20px;
-                       font-size:12px;">
-            DAX
-          </span>
-
-          <span style="background:#F1F5F9;
-                       padding:5px 12px;
-                       border-radius:20px;
-                       font-size:12px;">
-            Business Intelligence
-          </span>
-
-        </div>
-
-        <a href="./ecommerce.html"
-           style="display:inline-block;
-                  background:#0D9488;
-                  color:#FFFFFF;
-                  padding:11px 22px;
-                  border-radius:6px;
-                  text-decoration:none;
-                  font-weight:600;
-                  font-size:14px;">
-          View Case Study &rarr;
-        </a>
-
-      </div>
-
-    </article>
-
-    <!-- FUTURE PROJECTS WILL BE ADDED HERE -->
-
-  </div>
-
-</section>
-
-
-    <h4>Business Challenge</h4>
-
-    <p>
-      Understand e-commerce business performance by analyzing
-      sales, customer behavior, inventory, and business trends
-      to support informed decision-making.
+    <p class="section-description">
+        A selection of my independent and academic work
+        across business, technology, and analytics.
     </p>
 
-    <h4>My Contribution</h4>
+    <div class="project-grid">
 
-    <p>
-      Independently developed an end-to-end business intelligence
-      solution using Microsoft Excel and Power BI, covering data
-      cleaning, transformation, relational modeling, DAX calculations,
-      interactive visualization, and business analysis.
-    </p>
 
-    <h4>Project Scope</h4>
+        <!-- PROJECT 01: E-COMMERCE -->
 
-    <div style="display:grid;
-                grid-template-columns:repeat(auto-fit,minmax(130px,1fr));
-                gap:15px;
-                margin:20px 0;">
+        <article class="project-card">
 
-      <div style="background:#F1F5F9; padding:15px;
-                  border-radius:8px; text-align:center;">
-        <strong style="font-size:28px; color:#0D9488;">4</strong>
-        <p>Datasets</p>
-      </div>
+            <a href="./ecommerce.html">
 
-      <div style="background:#F1F5F9; padding:15px;
-                  border-radius:8px; text-align:center;">
-        <strong style="font-size:28px; color:#0D9488;">5</strong>
-        <p>Model Tables</p>
-      </div>
+                <img
+                    class="project-image"
+                    src="./executive-summary.png"
+                    alt="E-Commerce Business Analytics Dashboard"
+                    loading="lazy"
+                >
 
-      <div style="background:#F1F5F9; padding:15px;
-                  border-radius:8px; text-align:center;">
-        <strong style="font-size:28px; color:#0D9488;">17</strong>
-        <p>DAX Measures</p>
-      </div>
+            </a>
 
-      <div style="background:#F1F5F9; padding:15px;
-                  border-radius:8px; text-align:center;">
-        <strong style="font-size:28px; color:#0D9488;">5</strong>
-        <p>Dashboard Pages</p>
-      </div>
+            <div class="project-content">
+
+                <div class="project-type">
+                    INDEPENDENT PROJECT
+                </div>
+
+                <h3>E-Commerce Business Analytics</h3>
+
+                <p class="project-description">
+                    Analyzed $13.84M in revenue to uncover
+                    sales trends, customer behavior,
+                    product demand, and strategic
+                    business opportunities.
+                </p>
+
+                <div class="tags">
+
+                    <span class="tag">Power BI</span>
+                    <span class="tag">Excel</span>
+                    <span class="tag">DAX</span>
+                    <span class="tag">
+                        Business Intelligence
+                    </span>
+
+                </div>
+
+                <a class="button" href="./ecommerce.html">
+                    View Case Study &rarr;
+                </a>
+
+            </div>
+
+        </article>
+
+
+        <!-- PROJECT 02: FUTURE TABLEAU PROJECT -->
+
+
+        <!-- ADD FUTURE PROJECTS HERE -->
+
 
     </div>
 
-   
-<h4>Business Performance Overview</h4>
-
-<div style="display:grid;
-            grid-template-columns:repeat(auto-fit,minmax(130px,1fr));
-            gap:15px; margin:20px 0;">
-
-  <div style="background:#F0FDFA; padding:18px;
-              border-radius:8px; text-align:center;">
-    <strong style="font-size:28px; color:#0D9488;">
-      $13.84M
-    </strong>
-    <p>Revenue Analyzed</p>
-  </div>
-
-  <div style="background:#F0FDFA; padding:18px;
-              border-radius:8px; text-align:center;">
-    <strong style="font-size:28px; color:#0D9488;">
-      56.15K
-    </strong>
-    <p>Total Orders</p>
-  </div>
-
-  <div style="background:#F0FDFA; padding:18px;
-              border-radius:8px; text-align:center;">
-    <strong style="font-size:28px; color:#0D9488;">
-      10K
-    </strong>
-    <p>Customers Analyzed</p>
-  </div>
-
-  <div style="background:#F0FDFA; padding:18px;
-              border-radius:8px; text-align:center;">
-    <strong style="font-size:28px; color:#0D9488;">
-      121K
-    </strong>
-    <p>Units Sold</p>
-  </div>
-
-</div>
-
-<h4>Key Business Insights</h4>
-
-<div style="border-left:4px solid #0D9488;
-            padding:12px 18px; margin:15px 0;
-            background:#F8FAFC;">
-
-  <strong>Revenue Concentration</strong>
-  <p>
-    Electronics accounted for approximately 53% of
-    total revenue, highlighting opportunities for
-    product prioritization and revenue diversification.
-  </p>
-
-</div>
-
-<div style="border-left:4px solid #0D9488;
-            padding:12px 18px; margin:15px 0;
-            background:#F8FAFC;">
-
-  <strong>Customer Membership Performance</strong>
-  <p>
-    Prime members represented 62.53% of customers
-    and generated approximately $8.7 million in
-    revenue, highlighting the importance of customer
-    retention and membership engagement.
-  </p>
-
-</div>
-
-<div style="border-left:4px solid #0D9488;
-            padding:12px 18px; margin:15px 0;
-            background:#F8FAFC;">
-
-  <strong>Digital Channel Performance</strong>
-  <p>
-    The mobile application contributed approximately
-    65% of total revenue, identifying mobile commerce
-    as a priority area for customer experience
-    and marketing optimization.
-  </p>
-
-</div>
-
-<div style="border-left:4px solid #0D9488;
-            padding:12px 18px; margin:15px 0;
-            background:#F8FAFC;">
-
-  <strong>Seasonal Demand Patterns</strong>
-  <p>
-    Year-end peaks in revenue and units sold
-    highlighted opportunities for proactive inventory
-    planning, promotional scheduling, and fulfillment
-    preparation.
-  </p>
-
-</div>
-
-<h4>Strategic Business Recommendations</h4>
-
-<ul>
-  <li>
-    Prioritize high-performing product categories
-    while exploring revenue diversification.
-  </li>
-  <li>
-    Develop targeted customer retention and
-    membership engagement strategies.
-  </li>
-  <li>
-    Optimize the mobile shopping experience.
-  </li>
-  <li>
-    Align inventory and operational planning
-    with seasonal demand patterns.
-  </li>
-</ul>
-
-<p style="font-size:13px; color:#64748B;">
-  Analysis period: January 2024 - December 2025.
-  Findings and recommendations are based on the
-  project dataset. Approximate revenue shares
-  are estimated from dashboard visualizations.
-</p>
-
-
-      <summary style="cursor:pointer; font-weight:600;
-                      color:#0D9488;">
-        Explore All Dashboard Pages
-      </summary>
-
-      <h4>Sales Deep Dive</h4>
-      <img src="./sales-deep-dive.png"
-           alt="Sales Deep Dive Dashboard"
-           style="width:100%; border-radius:8px;"
-           loading="lazy">
-
-      <h4>Inventory Tracking</h4>
-      <img src="./inventory-tracking.png"
-           alt="Inventory Tracking Dashboard"
-           style="width:100%; border-radius:8px;"
-           loading="lazy">
-
-      <h4>Customer Focus</h4>
-      <img src="./customer-focus.png"
-           alt="Customer Focus Dashboard"
-           style="width:100%; border-radius:8px;"
-           loading="lazy">
-
-      <h4>Overlap and Trend Analysis</h4>
-      <img src="./overlap-trend-analysis.png"
-           alt="Overlap and Trend Analysis Dashboard"
-           style="width:100%; border-radius:8px;"
-           loading="lazy">
-
-    </details>
-
-    <a href="https://github.com/prajitadahal07-creator/Ecommerce-PowerBI-Dashboard"
-       target="_blank"
-       rel="noopener noreferrer"
-       style="display:inline-block;
-              background:#0D9488;
-              color:white;
-              padding:12px 24px;
-              border-radius:6px;
-              text-decoration:none;
-              font-weight:600;">
-      View Full Project on GitHub &#8599;
-    </a>
-
-  </div>
 </section>
+
+
+<!-- TECHNICAL SKILLS -->
 
 <section id="skills">
-  <h2>Technical Skills</h2>
 
-  <div class="skills">
-    <div class="skill">Microsoft Excel</div>
-    <div class="skill">Microsoft Power BI</div>
-    <div class="skill">DAX</div>
-    <div class="skill">Power Query</div>
-    <div class="skill">Data Modeling</div>
-    <div class="skill">Data Visualization</div>
-    <div class="skill">Business Analytics</div>
-    <div class="skill">Data Validation</div>
-  </div>
+    <h2>Technical Skills</h2>
+
+    <div class="skills">
+
+        <div class="skill">Microsoft Excel</div>
+
+        <div class="skill">Microsoft Power BI</div>
+
+        <div class="skill">DAX</div>
+
+        <div class="skill">Power Query</div>
+
+        <div class="skill">Data Modeling</div>
+
+        <div class="skill">Data Visualization</div>
+
+        <div class="skill">Business Analytics</div>
+
+        <div class="skill">Data Validation</div>
+
+    </div>
+
 </section>
+
+
+<!-- CERTIFICATIONS -->
 
 <section id="credentials">
-  <h2>Certifications &amp; Professional Development</h2>
 
-  <p>
-    Committed to continuous learning and developing
-    practical professional skills through coursework,
-    independent projects, and online training.
-  </p>
+    <h2>Certifications &amp; Professional Development</h2>
+
+    <p>
+        Committed to continuous learning and developing
+        practical professional skills through coursework,
+        independent projects, and online training.
+    </p>
+
 </section>
 
+
+<!-- FOOTER -->
+
 <footer>
-  <p>Praju Dahal | Professional Portfolio</p>
-  <a href="#home" style="color:#5eead4">
-    Back to Top ↑
-  </a>
+
+    <p>Praju Dahal | Professional Portfolio</p>
+
+    <a href="#home">
+        Back to Top &uarr;
+    </a>
+
 </footer>
 
 </body>
+
 </html>
