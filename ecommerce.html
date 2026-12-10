@@ -1,0 +1,587 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>E-Commerce Case Study | Prajita Dahal</title>
+
+<style>
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #F8FAFC;
+    color: #334155;
+    line-height: 1.7;
+}
+
+nav {
+    background: #0F172A;
+    padding: 18px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+nav a:hover {
+    color: #5EEAD4;
+}
+
+.hero {
+    background: #0F172A;
+    color: white;
+    padding: 65px 8%;
+}
+
+.hero h1 {
+    font-size: clamp(32px, 5vw, 48px);
+    line-height: 1.2;
+    margin: 15px 0;
+}
+
+.hero p {
+    color: #CBD5E1;
+    max-width: 750px;
+}
+
+.eyebrow {
+    color: #5EEAD4;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 2px;
+}
+
+.container {
+    max-width: 1100px;
+    margin: auto;
+    padding: 40px 24px;
+}
+
+section {
+    margin-bottom: 45px;
+}
+
+h2 {
+    color: #0F172A;
+    font-size: 26px;
+    margin-bottom: 20px;
+}
+
+h3 {
+    color: #0F172A;
+}
+
+.metrics {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 18px;
+}
+
+.metric {
+    background: white;
+    border: 1px solid #E2E8F0;
+    padding: 25px;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.metric strong {
+    display: block;
+    font-size: 32px;
+    color: #0D9488;
+}
+
+.metric span {
+    font-size: 14px;
+    color: #64748B;
+}
+
+.dashboard {
+    width: 100%;
+    border-radius: 12px;
+    border: 1px solid #E2E8F0;
+    display: block;
+    margin: 15px 0;
+}
+
+.card {
+    background: white;
+    border: 1px solid #E2E8F0;
+    padding: 25px;
+    border-radius: 12px;
+    margin-bottom: 18px;
+}
+
+.two-column {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 20px;
+}
+
+.tag {
+    display: inline-block;
+    background: #CCFBF1;
+    color: #115E59;
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 600;
+    margin: 4px;
+}
+
+.insight {
+    background: white;
+    border-left: 4px solid #0D9488;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 15px;
+}
+
+.insight h3 {
+    margin-top: 0;
+    margin-bottom: 8px;
+}
+
+.insight p {
+    margin-bottom: 0;
+}
+
+details {
+    background: white;
+    border: 1px solid #E2E8F0;
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 12px;
+}
+
+summary {
+    cursor: pointer;
+    color: #0F172A;
+    font-weight: 600;
+}
+
+summary:hover {
+    color: #0D9488;
+}
+
+.button {
+    display: inline-block;
+    background: #0D9488;
+    color: white;
+    padding: 13px 24px;
+    border-radius: 7px;
+    text-decoration: none;
+    font-weight: 600;
+    margin: 8px 8px 8px 0;
+}
+
+.button:hover {
+    background: #115E59;
+}
+
+.secondary-button {
+    background: transparent;
+    color: #0F172A;
+    border: 1px solid #CBD5E1;
+}
+
+.secondary-button:hover {
+    background: #E2E8F0;
+}
+
+.note {
+    color: #64748B;
+    font-size: 13px;
+}
+
+footer {
+    background: #0F172A;
+    color: #CBD5E1;
+    text-align: center;
+    padding: 25px;
+    font-size: 14px;
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+    <a href="./index.html">PRAJITA DAHAL</a>
+    <a href="./index.html#projects">← Back to Portfolio</a>
+</nav>
+
+<header class="hero">
+
+    <div class="eyebrow">
+        INDEPENDENT PROJECT · BUSINESS INTELLIGENCE
+    </div>
+
+    <h1>E-Commerce Business Performance & Analytics</h1>
+
+    <p>
+        An end-to-end business intelligence case study exploring
+        sales performance, customer behavior, product demand,
+        and strategic business opportunities.
+    </p>
+
+    <p>January 2024 – December 2025 Dataset</p>
+
+    <span class="tag">Power BI</span>
+    <span class="tag">Excel</span>
+    <span class="tag">Power Query</span>
+    <span class="tag">DAX</span>
+    <span class="tag">Data Modeling</span>
+
+</header>
+
+<main class="container">
+
+<section>
+
+    <div class="metrics">
+
+        <div class="metric">
+            <strong>$13.84M</strong>
+            <span>Revenue Analyzed</span>
+        </div>
+
+        <div class="metric">
+            <strong>56.15K</strong>
+            <span>Total Orders</span>
+        </div>
+
+        <div class="metric">
+            <strong>10K</strong>
+            <span>Customers Analyzed</span>
+        </div>
+
+        <div class="metric">
+            <strong>121K</strong>
+            <span>Units Sold</span>
+        </div>
+
+    </div>
+
+</section>
+
+<section>
+
+    <h2>Executive Summary</h2>
+
+    <a href="./executive-summary.png" target="_blank"
+       rel="noopener noreferrer">
+        <img class="dashboard"
+             src="./executive-summary.png"
+             alt="E-Commerce Executive Summary Dashboard">
+    </a>
+
+    <p class="note">Click the dashboard to view it in full size.</p>
+
+</section>
+
+<section>
+
+    <div class="two-column">
+
+        <div class="card">
+
+            <h2>Business Challenge</h2>
+
+            <p>
+                E-commerce businesses generate large volumes of
+                sales, customer, and product data. The challenge
+                is to transform this information into meaningful
+                insights that support business decisions.
+            </p>
+
+            <p>
+                This project explores revenue drivers, customer
+                purchasing behavior, product demand, and
+                opportunities for operational improvement.
+            </p>
+
+        </div>
+
+        <div class="card">
+
+            <h2>My Contribution</h2>
+
+            <p>
+                Independently developed the complete analytics
+                solution, from data preparation and transformation
+                to dashboard development and interpretation of
+                business performance.
+            </p>
+
+            <p>
+                Translated analytical findings into proposed
+                business recommendations.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section>
+
+    <h2>Project Methodology</h2>
+
+    <div class="two-column">
+
+        <div class="card">
+            <h3>01. Data Preparation</h3>
+            <p>
+                Cleaned and prepared four datasets using
+                Microsoft Excel and Power Query.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>02. Data Modeling</h3>
+            <p>
+                Developed a relational data model with five
+                tables and six active relationships.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>03. Business Calculations</h3>
+            <p>
+                Created 17 DAX measures to evaluate
+                business performance and customer behavior.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>04. Visualization & Analysis</h3>
+            <p>
+                Designed five interactive Power BI report
+                pages to communicate business insights.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<section>
+
+    <h2>Key Business Findings</h2>
+
+    <div class="insight">
+        <h3>Revenue Concentration</h3>
+        <p>
+            Electronics accounted for approximately 53% of
+            total revenue, making it the leading product
+            category and highlighting revenue concentration.
+        </p>
+    </div>
+
+    <div class="insight">
+        <h3>Customer Membership</h3>
+        <p>
+            Prime members represented 62.53% of customers
+            and contributed approximately $8.7 million
+            in revenue.
+        </p>
+    </div>
+
+    <div class="insight">
+        <h3>Digital Channel Performance</h3>
+        <p>
+            The mobile application generated approximately
+            65% of total revenue, establishing it as the
+            dominant sales channel in the dataset.
+        </p>
+    </div>
+
+    <div class="insight">
+        <h3>Seasonal Demand</h3>
+        <p>
+            Revenue and product demand increased toward
+            the end of both 2024 and 2025, suggesting
+            opportunities for seasonal operational planning.
+        </p>
+    </div>
+
+    <p class="note">
+        Approximate revenue figures and shares are estimated
+        from dashboard visualizations.
+    </p>
+
+</section>
+
+<section>
+
+    <h2>Strategic Recommendations</h2>
+
+    <div class="card">
+
+        <ul>
+            <li>
+                Prioritize high-performing product categories
+                while exploring revenue diversification.
+            </li>
+
+            <li>
+                Evaluate customer retention and membership
+                engagement opportunities.
+            </li>
+
+            <li>
+                Prioritize mobile shopping experience
+                and digital channel optimization.
+            </li>
+
+            <li>
+                Align inventory, promotional campaigns,
+                and fulfillment planning with seasonal demand.
+            </li>
+        </ul>
+
+        <p class="note">
+            These are proposed recommendations based on the
+            analysis, not implemented business outcomes.
+        </p>
+
+    </div>
+
+</section>
+
+<section>
+
+    <h2>Explore the Dashboards</h2>
+
+    <p>
+        Select a dashboard below to explore specific
+        areas of business performance.
+    </p>
+
+    <details>
+        <summary>01. Sales Deep Dive</summary>
+
+        <p>
+            Revenue trends, sales channels, top-performing
+            products, and order status analysis.
+        </p>
+
+        <a href="./sales-deep-dive.png" target="_blank"
+           rel="noopener noreferrer">
+            <img class="dashboard"
+                 src="./sales-deep-dive.png"
+                 alt="Sales Deep Dive Dashboard"
+                 loading="lazy">
+        </a>
+
+    </details>
+
+    <details>
+        <summary>02. Product Demand & Inventory Planning</summary>
+
+        <p>
+            Product demand, sales volume, category performance,
+            and insights supporting inventory planning.
+        </p>
+
+        <a href="./inventory-tracking.png" target="_blank"
+           rel="noopener noreferrer">
+            <img class="dashboard"
+                 src="./inventory-tracking.png"
+                 alt="Product Demand Dashboard"
+                 loading="lazy">
+        </a>
+
+    </details>
+
+    <details>
+        <summary>03. Customer Focus</summary>
+
+        <p>
+            Customer segmentation, membership performance,
+            geographic distribution, and payment preferences.
+        </p>
+
+        <a href="./customer-focus.png" target="_blank"
+           rel="noopener noreferrer">
+            <img class="dashboard"
+                 src="./customer-focus.png"
+                 alt="Customer Focus Dashboard"
+                 loading="lazy">
+        </a>
+
+    </details>
+
+    <details>
+        <summary>04. Overlap & Trend Analysis</summary>
+
+        <p>
+            Annual performance, customer ratings,
+            product demand, and membership trends.
+        </p>
+
+        <a href="./overlap-trend-analysis.png" target="_blank"
+           rel="noopener noreferrer">
+            <img class="dashboard"
+                 src="./overlap-trend-analysis.png"
+                 alt="Overlap and Trend Analysis Dashboard"
+                 loading="lazy">
+        </a>
+
+    </details>
+
+</section>
+
+<section>
+
+    <h2>Project Documentation</h2>
+
+    <p>
+        Explore the complete project repository for
+        technical documentation, methodology, and
+        additional project details.
+    </p>
+
+    <a class="button"
+       href="https://prajitadahal07-creator.github.io/praju-dahal.github.io/"
+       target="_blank"
+       rel="noopener noreferrer">
+        View Full Project on GitHub ↗
+    </a>
+
+    <a class="button secondary-button"
+       href="./index.html#projects">
+        ← Back to All Projects
+    </a>
+
+</section>
+
+</main>
+
+<footer>
+    © 2026 Prajita Dahal | Professional Portfolio
+</footer>
+
+</body>
+</html>
