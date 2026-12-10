@@ -1,0 +1,692 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>About Me | Praju Dahal</title>
+
+<style>
+
+:root {
+    --navy: #0f172a;
+    --teal: #0d9488;
+    --light: #f8fafc;
+    --gray: #475569;
+    --border: #e2e8f0;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: var(--light);
+    color: var(--navy);
+    line-height: 1.8;
+}
+
+/* NAVIGATION */
+
+nav {
+    background: var(--navy);
+    padding: 18px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo {
+    color: #5eead4;
+    font-size: 25px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.nav-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.nav-links a:hover {
+    color: #5eead4;
+}
+
+/* HEADER */
+
+.hero {
+    background: var(--navy);
+    color: white;
+    padding: 65px 8%;
+}
+
+.hero-content {
+    max-width: 1000px;
+    margin: auto;
+}
+
+.eyebrow {
+    color: #5eead4;
+    font-size: 12px;
+    letter-spacing: 3px;
+    font-weight: 600;
+}
+
+.hero h1 {
+    font-size: clamp(36px, 6vw, 54px);
+    line-height: 1.2;
+    margin: 15px 0;
+}
+
+.hero p {
+    color: #cbd5e1;
+    max-width: 700px;
+    font-size: 17px;
+}
+
+/* CONTENT */
+
+section {
+    max-width: 1100px;
+    margin: auto;
+    padding: 30px 6%;
+}
+
+h2 {
+    font-size: 27px;
+    border-left: 4px solid var(--teal);
+    padding-left: 15px;
+    margin-bottom: 20px;
+}
+
+h3 {
+    margin-top: 0;
+    line-height: 1.4;
+}
+
+.card {
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 25px;
+    margin-bottom: 18px;
+}
+
+.card p:last-child {
+    margin-bottom: 0;
+}
+
+.company {
+    color: #0f766e;
+    font-weight: 600;
+}
+
+.date {
+    font-size: 14px;
+    color: var(--gray);
+}
+
+/* EDUCATION */
+
+.education-card {
+    border-left: 4px solid var(--teal);
+}
+
+.education-card h3 {
+    font-size: 23px;
+}
+
+/* EXPERIENCE */
+
+.experience-card {
+    border-left: 4px solid var(--teal);
+}
+
+.impact-grid {
+    display: grid;
+    grid-template-columns: repeat(
+        auto-fit, minmax(140px, 1fr)
+    );
+    gap: 15px;
+    margin-top: 22px;
+}
+
+.impact {
+    background: #f0fdfa;
+    border-radius: 8px;
+    padding: 18px;
+    text-align: center;
+}
+
+.impact strong {
+    display: block;
+    color: #0f766e;
+    font-size: 28px;
+}
+
+.impact span {
+    font-size: 13px;
+    color: var(--gray);
+}
+
+/* PROFESSIONAL INTERESTS */
+
+.interest-grid {
+    display: grid;
+    grid-template-columns: repeat(
+        auto-fit, minmax(min(100%, 220px), 1fr)
+    );
+    gap: 16px;
+}
+
+.interest {
+    background: white;
+    border: 1px solid var(--border);
+    border-top: 3px solid var(--teal);
+    border-radius: 8px;
+    padding: 20px;
+}
+
+.interest h3 {
+    font-size: 17px;
+    margin-bottom: 8px;
+}
+
+.interest p {
+    color: var(--gray);
+    font-size: 14px;
+    margin: 0;
+}
+
+/* BUTTONS */
+
+.button {
+    display: inline-block;
+    background: #0f766e;
+    color: white;
+    padding: 11px 22px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.button:hover {
+    background: #115e59;
+}
+
+.button-outline {
+    display: inline-block;
+    border: 1px solid #5eead4;
+    color: #5eead4;
+    padding: 11px 22px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+/* CONTACT */
+
+.contact {
+    background: var(--navy);
+    color: white;
+    padding: 45px 8%;
+    margin-top: 40px;
+    text-align: center;
+}
+
+.contact h2 {
+    border: none;
+    padding: 0;
+}
+
+.contact p {
+    color: #cbd5e1;
+}
+
+.contact-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 25px;
+}
+
+/* FOOTER */
+
+footer {
+    background: #020617;
+    color: #cbd5e1;
+    text-align: center;
+    padding: 20px;
+    font-size: 13px;
+}
+
+footer a {
+    color: #5eead4;
+    text-decoration: none;
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+
+    nav {
+        padding: 15px 5%;
+    }
+
+    .nav-links {
+        gap: 12px;
+    }
+
+    .nav-links a {
+        font-size: 12px;
+    }
+
+    .hero {
+        padding: 45px 6%;
+    }
+
+    section {
+        padding: 25px 6%;
+    }
+
+    .card {
+        padding: 20px;
+    }
+
+    h2 {
+        font-size: 24px;
+    }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    html {
+        scroll-behavior: auto;
+    }
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+
+<nav>
+
+    <a class="logo" href="./index.html">PD.</a>
+
+    <div class="nav-links">
+
+        <a href="./index.html">Home</a>
+        <a href="./about.html" aria-current="page">About</a>
+        <a href="./index.html#projects">Projects</a>
+        <a href="./index.html#skills">Skills</a>
+        <a href="./index.html#achievements">Achievements</a>
+        <a href="./index.html#contact">Contact</a>
+
+    </div>
+
+</nav>
+
+
+<!-- PAGE HEADER -->
+
+<header class="hero">
+
+    <div class="hero-content">
+
+        <div class="eyebrow">
+            BEYOND THE RESUME
+        </div>
+
+        <h1>About Me</h1>
+
+        <p>
+            Exploring the intersection of business,
+            technology, and people through curiosity,
+            practical experience, and continuous learning.
+        </p>
+
+    </div>
+
+</header>
+
+
+<!-- PROFESSIONAL STORY -->
+
+<section>
+
+    <h2>My Professional Journey</h2>
+
+    <p>
+        I am an Information Systems and Analytics student
+        at Rowan University with an interest in understanding
+        how technology, information, and business processes
+        work together to solve organizational challenges.
+    </p>
+
+    <p>
+        My experience spans enterprise systems, business
+        analytics, university operations, and strategic
+        case competitions. These experiences have shaped
+        my ability to approach problems from both
+        technical and business perspectives.
+    </p>
+
+    <p>
+        I enjoy learning new technologies, understanding
+        how organizations operate, collaborating with
+        others, and translating complex information into
+        practical solutions.
+    </p>
+
+    <p>
+        As I continue developing my professional career,
+        I aim to contribute to organizations where
+        technology, analytical thinking, and business
+        strategy create meaningful value.
+    </p>
+
+</section>
+
+
+<!-- EDUCATION -->
+
+<section>
+
+    <h2>Education</h2>
+
+    <article class="card education-card">
+
+        <h3>Rowan University</h3>
+
+        <div class="date">
+            Glassboro, New Jersey | Expected May 2027
+        </div>
+
+        <p>
+            <strong>
+                Bachelor of Science in Information
+                System and Analytics
+            </strong>
+        </p>
+
+        <p>
+            Concentration in Honors Studies
+            <br>
+            Certificate of Undergraduate Study
+            in Business Analytics
+        </p>
+
+        <p>
+            <strong>GPA:</strong> 3.838
+        </p>
+
+        <p>
+            My academic background combines business
+            knowledge, database systems, business
+            intelligence, analytics, and technology-driven
+            problem-solving.
+        </p>
+
+    </article>
+
+</section>
+
+
+<!-- PROFESSIONAL EXPERIENCE -->
+
+<section>
+
+    <h2>Experience Highlights</h2>
+
+    <article class="card experience-card">
+
+        <h3>Human Resources Information Systems Intern</h3>
+
+        <div class="company">
+            Penske Truck Leasing
+        </div>
+
+        <div class="date">
+            May 2026 – August 2026 | Reading, PA
+        </div>
+
+        <p>
+            My internship provided hands-on exposure to
+            enterprise HR technology, system configuration
+            analysis, data governance, and technical
+            documentation within a corporate environment.
+        </p>
+
+        <p>
+            I developed a standardized documentation
+            framework adopted by the HRIS team and
+            supported user access management for a
+            shared HR data governance platform.
+        </p>
+
+        <div class="impact-grid">
+
+            <div class="impact">
+
+                <strong>100+</strong>
+
+                <span>
+                    Oracle HCM Redwood pages
+                    analyzed and documented
+                </span>
+
+            </div>
+
+            <div class="impact">
+
+                <strong>500+</strong>
+
+                <span>
+                    HR associates onboarded to
+                    a data governance site
+                </span>
+
+            </div>
+
+        </div>
+
+        <p>
+            This experience strengthened my understanding
+            of enterprise applications, documentation
+            standards, data accuracy, and collaboration
+            across business and technology teams.
+        </p>
+
+    </article>
+
+
+    <article class="card experience-card">
+
+        <h3>University Operations &amp; Student Services</h3>
+
+        <div class="company">
+            Rowan University
+        </div>
+
+        <div class="date">
+            January 2024 – Present
+        </div>
+
+        <p>
+            Through my roles as an Information Service
+            Specialist at the Chamberlain Student Center
+            and Main Office Assistant at the Recreation
+            Center, I have developed practical experience
+            in customer service, operational support,
+            service request management, and communication.
+        </p>
+
+        <p>
+            These roles have strengthened my ability
+            to manage responsibilities, maintain accuracy,
+            resolve inquiries, and work effectively
+            with diverse groups of people.
+        </p>
+
+    </article>
+
+</section>
+
+
+<!-- PROFESSIONAL INTERESTS -->
+
+<section>
+
+    <h2>Professional Interests</h2>
+
+    <div class="interest-grid">
+
+        <article class="interest">
+
+            <h3>Enterprise Technology</h3>
+
+            <p>
+                Understanding how enterprise applications
+                support business processes, employees,
+                and organizational efficiency.
+            </p>
+
+        </article>
+
+        <article class="interest">
+
+            <h3>Business Analytics</h3>
+
+            <p>
+                Transforming data into meaningful
+                insights that support informed
+                business decisions.
+            </p>
+
+        </article>
+
+        <article class="interest">
+
+            <h3>Business Strategy</h3>
+
+            <p>
+                Evaluating organizational challenges
+                and developing practical,
+                evidence-based recommendations.
+            </p>
+
+        </article>
+
+        <article class="interest">
+
+            <h3>Process Improvement</h3>
+
+            <p>
+                Exploring opportunities to improve
+                workflows, documentation, data
+                quality, and operational efficiency.
+            </p>
+
+        </article>
+
+    </div>
+
+</section>
+
+
+<!-- EXPLORE MY WORK -->
+
+<section>
+
+    <h2>Putting Knowledge into Practice</h2>
+
+    <p>
+        My portfolio brings together independent projects,
+        academic experiences, and professional learning
+        to demonstrate how I apply my knowledge to
+        practical business and technology challenges.
+    </p>
+
+    <a class="button" href="./index.html#projects">
+        Explore My Projects &rarr;
+    </a>
+
+</section>
+
+
+<!-- CONTACT -->
+
+<div class="contact">
+
+    <h2>Let's Connect</h2>
+
+    <p>
+        Always interested in learning, collaboration,
+        and new professional opportunities.
+    </p>
+
+    <div class="contact-links">
+
+        <a class="button"
+           href="mailto:prajudahal07@gmail.com">
+
+            Email Me
+
+        </a>
+
+        <a class="button-outline"
+           href="https://www.linkedin.com/in/prajudahal/"
+           target="_blank"
+           rel="noopener noreferrer">
+
+            LinkedIn &#8599;
+
+        </a>
+
+    </div>
+
+</div>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+    <p>Praju Dahal | Professional Portfolio</p>
+
+    <a href="./index.html">
+        &larr; Return to Homepage
+    </a>
+
+</footer>
+
+</body>
+
+</html>
