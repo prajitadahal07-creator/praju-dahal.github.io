@@ -1,0 +1,649 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Achievements | Praju Dahal</title>
+
+<style>
+
+:root {
+    --navy: #0f172a;
+    --teal: #0d9488;
+    --light: #f8fafc;
+    --gray: #475569;
+    --border: #e2e8f0;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: var(--light);
+    color: var(--navy);
+    line-height: 1.7;
+}
+
+/* NAVIGATION */
+
+nav {
+    background: var(--navy);
+    padding: 18px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo {
+    color: #5eead4;
+    font-size: 25px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.nav-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.nav-links a:hover {
+    color: #5eead4;
+}
+
+/* PAGE HEADER */
+
+.hero {
+    background: var(--navy);
+    color: white;
+    padding: 65px 8%;
+}
+
+.hero-content {
+    max-width: 1000px;
+    margin: auto;
+}
+
+.eyebrow {
+    color: #5eead4;
+    font-size: 12px;
+    letter-spacing: 3px;
+    font-weight: 600;
+}
+
+.hero h1 {
+    font-size: clamp(32px, 6vw, 54px);
+    line-height: 1.2;
+    margin: 15px 0;
+}
+
+.hero p {
+    color: #cbd5e1;
+    max-width: 700px;
+    font-size: 17px;
+}
+
+/* GENERAL CONTENT */
+
+section {
+    max-width: 1100px;
+    margin: auto;
+    padding: 35px 6%;
+}
+
+h2 {
+    font-size: 27px;
+    border-left: 4px solid var(--teal);
+    padding-left: 15px;
+    margin-bottom: 25px;
+}
+
+h3 {
+    line-height: 1.4;
+}
+
+h4 {
+    margin-bottom: 8px;
+}
+
+/* ACHIEVEMENT CARDS */
+
+.achievement-card {
+    background: white;
+    border: 1px solid var(--border);
+    border-left: 4px solid var(--teal);
+    border-radius: 12px;
+    padding: 30px;
+    margin-bottom: 25px;
+}
+
+.first-place {
+    border-left-color: #ca8a04;
+}
+
+.award-label {
+    display: inline-block;
+    background: #fef3c7;
+    color: #92400e;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    padding: 7px 14px;
+    border-radius: 5px;
+}
+
+.participant-label {
+    display: inline-block;
+    background: #f0fdfa;
+    color: #0f766e;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    padding: 7px 14px;
+    border-radius: 5px;
+}
+
+.achievement-card h3 {
+    font-size: 25px;
+    margin: 15px 0 8px;
+}
+
+.date {
+    color: var(--gray);
+    font-size: 14px;
+}
+
+.case-details {
+    display: grid;
+    grid-template-columns: repeat(
+        auto-fit, minmax(min(100%, 240px), 1fr)
+    );
+    gap: 18px;
+    margin: 25px 0;
+}
+
+.detail {
+    background: #f8fafc;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 20px;
+}
+
+.detail h4 {
+    color: #0f766e;
+    margin-top: 0;
+}
+
+.detail p {
+    font-size: 14px;
+    color: var(--gray);
+    margin-bottom: 0;
+}
+
+/* SKILL TAGS */
+
+.tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 20px;
+}
+
+.tag {
+    background: #f1f5f9;
+    color: #334155;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+}
+
+/* OPTIONAL ACHIEVEMENT PHOTOS */
+
+.achievement-image {
+    width: 100%;
+    max-height: 450px;
+    object-fit: contain;
+    background: #f1f5f9;
+    border-radius: 8px;
+    margin-top: 20px;
+}
+
+/* BUTTONS */
+
+.button {
+    display: inline-block;
+    background: #0f766e;
+    color: white;
+    padding: 11px 22px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.button:hover {
+    background: #115e59;
+}
+
+.button-outline {
+    display: inline-block;
+    border: 1px solid #5eead4;
+    color: #5eead4;
+    padding: 11px 22px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+/* CONTACT */
+
+.contact {
+    background: var(--navy);
+    color: white;
+    padding: 45px 8%;
+    margin-top: 35px;
+    text-align: center;
+}
+
+.contact h2 {
+    border: none;
+    padding: 0;
+}
+
+.contact p {
+    color: #cbd5e1;
+}
+
+.contact-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 25px;
+}
+
+/* FOOTER */
+
+footer {
+    background: #020617;
+    color: #cbd5e1;
+    text-align: center;
+    padding: 20px;
+    font-size: 13px;
+}
+
+footer a {
+    color: #5eead4;
+    text-decoration: none;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 600px) {
+
+    nav {
+        padding: 15px 5%;
+    }
+
+    .nav-links {
+        gap: 12px;
+    }
+
+    .nav-links a {
+        font-size: 12px;
+    }
+
+    .hero {
+        padding: 45px 6%;
+    }
+
+    section {
+        padding: 25px 6%;
+    }
+
+    .achievement-card {
+        padding: 20px;
+    }
+
+    .achievement-card h3 {
+        font-size: 21px;
+    }
+
+    h2 {
+        font-size: 24px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    html {
+        scroll-behavior: auto;
+    }
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+
+<nav>
+
+    <a class="logo" href="./index.html">PD.</a>
+
+    <div class="nav-links">
+
+        <a href="./index.html">Home</a>
+        <a href="./about.html">About</a>
+        <a href="./index.html#projects">Projects</a>
+        <a href="./index.html#skills">Skills</a>
+        <a href="./achievements.html"
+           aria-current="page">Achievements</a>
+        <a href="./index.html#contact">Contact</a>
+
+    </div>
+
+</nav>
+
+
+<!-- PAGE HEADER -->
+
+<header class="hero">
+
+    <div class="hero-content">
+
+        <div class="eyebrow">
+            STRATEGY • COLLABORATION • PROBLEM-SOLVING
+        </div>
+
+        <h1>Achievements &amp; Competitions</h1>
+
+        <p>
+            Applying business knowledge, analytical thinking,
+            and collaborative problem-solving to real-world
+            organizational challenges.
+        </p>
+
+    </div>
+
+</header>
+
+
+<!-- CASE COMPETITIONS -->
+
+<section>
+
+    <h2>Selected Achievements</h2>
+
+
+    <!-- FIRST PLACE CASE COMPETITION -->
+
+    <article class="achievement-card first-place">
+
+        <span class="award-label">
+            FIRST PLACE — TEAM ACHIEVEMENT
+        </span>
+
+        <h3>A Real-World Strategic Case Competition</h3>
+
+        <div class="date">
+            Rowan University | November 2026
+        </div>
+
+        <p>
+            Collaborated with a team to analyze
+            Fulton Bank's customer retention challenges
+            and develop strategic recommendations
+            aimed at improving customer loyalty.
+        </p>
+
+        <div class="case-details">
+
+            <div class="detail">
+
+                <h4>The Business Challenge</h4>
+
+                <p>
+                    Understand customer retention
+                    challenges and identify opportunities
+                    to strengthen customer loyalty
+                    within the banking industry.
+                </p>
+
+            </div>
+
+            <div class="detail">
+
+                <h4>Our Approach</h4>
+
+                <p>
+                    Collaboratively analyzed the business
+                    challenge and developed strategic
+                    recommendations for customer retention.
+                </p>
+
+            </div>
+
+            <div class="detail">
+
+                <h4>The Outcome</h4>
+
+                <p>
+                    Presented our strategic recommendations
+                    as a team and earned first place
+                    in the competition.
+                </p>
+
+            </div>
+
+        </div>
+
+        <h4>Skills Demonstrated</h4>
+
+        <div class="tags">
+
+            <span class="tag">Business Strategy</span>
+            <span class="tag">Customer Retention</span>
+            <span class="tag">Business Analysis</span>
+            <span class="tag">Critical Thinking</span>
+            <span class="tag">Team Collaboration</span>
+            <span class="tag">Presentation</span>
+
+        </div>
+
+        <!-- ADD APPROVED COMPETITION PHOTO HERE -->
+
+        <!-- ADD INDIVIDUAL CONTRIBUTION DETAILS HERE -->
+
+    </article>
+
+
+    <!-- VIRTUA HEALTH CASE COMPETITION -->
+
+    <article class="achievement-card">
+
+        <span class="participant-label">
+            CASE COMPETITION PARTICIPANT
+        </span>
+
+        <h3>Virtua Health Case Study Competition</h3>
+
+        <div class="date">
+            Rowan University | October 2024
+        </div>
+
+        <p>
+            Collaborated with a team to evaluate
+            a real-world healthcare IT case study,
+            identify operational inefficiencies,
+            and develop technology-driven solutions.
+        </p>
+
+        <div class="case-details">
+
+            <div class="detail">
+
+                <h4>The Business Challenge</h4>
+
+                <p>
+                    Evaluate operational inefficiencies
+                    within a healthcare IT environment
+                    and identify opportunities
+                    for improvement.
+                </p>
+
+            </div>
+
+            <div class="detail">
+
+                <h4>Our Approach</h4>
+
+                <p>
+                    Worked collaboratively to analyze
+                    the case and develop potential
+                    technology-driven solutions.
+                </p>
+
+            </div>
+
+            <div class="detail">
+
+                <h4>The Outcome</h4>
+
+                <p>
+                    Presented our proposed solutions
+                    to industry professionals as part
+                    of the case competition.
+                </p>
+
+            </div>
+
+        </div>
+
+        <h4>Skills Demonstrated</h4>
+
+        <div class="tags">
+
+            <span class="tag">Healthcare IT</span>
+            <span class="tag">Process Improvement</span>
+            <span class="tag">Business Analysis</span>
+            <span class="tag">Problem-Solving</span>
+            <span class="tag">Team Collaboration</span>
+            <span class="tag">Presentation</span>
+
+        </div>
+
+        <!-- ADD APPROVED COMPETITION PHOTO HERE -->
+
+        <!-- ADD INDIVIDUAL CONTRIBUTION DETAILS HERE -->
+
+    </article>
+
+
+    <!-- ADD FUTURE ACHIEVEMENTS HERE -->
+
+
+</section>
+
+
+<!-- PROFESSIONAL REFLECTION -->
+
+<section>
+
+    <h2>Beyond the Classroom</h2>
+
+    <p>
+        Participating in business case competitions
+        has provided opportunities to apply academic
+        knowledge to practical organizational challenges,
+        collaborate with others, and communicate
+        business recommendations.
+    </p>
+
+    <p>
+        These experiences complement my technical
+        projects and professional background by
+        strengthening my understanding of business
+        strategy, technology, and organizational
+        problem-solving.
+    </p>
+
+    <a class="button" href="./index.html#projects">
+        Explore My Projects &rarr;
+    </a>
+
+</section>
+
+
+<!-- CONTACT -->
+
+<div class="contact">
+
+    <h2>Let's Connect</h2>
+
+    <p>
+        Interested in professional opportunities,
+        collaboration, and continuous learning.
+    </p>
+
+    <div class="contact-links">
+
+        <a class="button"
+           href="mailto:prajudahal07@gmail.com">
+
+            Email Me
+
+        </a>
+
+        <a class="button-outline"
+           href="https://www.linkedin.com/in/prajudahal/"
+           target="_blank"
+           rel="noopener noreferrer">
+
+            LinkedIn &#8599;
+
+        </a>
+
+    </div>
+
+</div>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+    <p>Praju Dahal | Professional Portfolio</p>
+
+    <a href="./index.html">
+        &larr; Return to Homepage
+    </a>
+
+</footer>
+
+</body>
+
+</html>
