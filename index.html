@@ -10,16 +10,20 @@
 <title>Praju Dahal | Professional Portfolio</title>
 
 <meta name="description"
-      content="Praju Dahal | Business, Technology, Enterprise Systems and Analytics Portfolio">
+      content="Praju Dahal's professional portfolio showcasing business analysis, enterprise systems, technology, analytics, and strategic problem-solving.">
 
 <style>
+
+/* GLOBAL STYLING */
 
 :root {
     --navy: #0f172a;
     --teal: #0d9488;
+    --dark-teal: #0f766e;
     --light: #f8fafc;
     --gray: #475569;
     --border: #e2e8f0;
+    --white: #ffffff;
 }
 
 * {
@@ -28,7 +32,7 @@
 
 html {
     scroll-behavior: smooth;
-    scroll-padding-top: 100px;
+    scroll-padding-top: 110px;
 }
 
 body {
@@ -38,6 +42,16 @@ body {
     color: var(--navy);
     line-height: 1.7;
 }
+
+a {
+    transition: color 0.2s, background 0.2s;
+}
+
+a:focus-visible {
+    outline: 3px solid #2dd4bf;
+    outline-offset: 4px;
+}
+
 
 /* NAVIGATION */
 
@@ -56,7 +70,7 @@ nav {
 
 .logo {
     color: #5eead4;
-    font-size: 25px;
+    font-size: 27px;
     font-weight: bold;
     text-decoration: none;
 }
@@ -64,11 +78,11 @@ nav {
 .nav-links {
     display: flex;
     flex-wrap: wrap;
-    gap: 20px;
+    gap: 22px;
 }
 
 .nav-links a {
-    color: white;
+    color: #ffffff;
     text-decoration: none;
     font-size: 14px;
 }
@@ -77,7 +91,8 @@ nav {
     color: #5eead4;
 }
 
-/* HERO */
+
+/* HERO SECTION */
 
 .hero {
     background: var(--navy);
@@ -85,20 +100,24 @@ nav {
     padding: 85px 8%;
 }
 
-.hero-content {
-    max-width: 1100px;
+.hero-container {
+    max-width: 1150px;
     margin: auto;
+    display: grid;
+    grid-template-columns: 1.6fr 1fr;
+    align-items: center;
+    gap: 60px;
 }
 
 .eyebrow {
     color: #5eead4;
-    letter-spacing: 3px;
     font-size: 12px;
-    font-weight: 600;
+    font-weight: bold;
+    letter-spacing: 2.5px;
 }
 
 .hero h1 {
-    font-size: clamp(36px, 6vw, 64px);
+    font-size: clamp(38px, 5vw, 60px);
     line-height: 1.2;
     margin: 18px 0;
 }
@@ -108,109 +127,160 @@ nav {
     font-size: clamp(20px, 3vw, 28px);
     border: none;
     padding: 0;
+    margin: 15px 0;
 }
 
 .hero p {
     color: #cbd5e1;
-    max-width: 680px;
-    font-size: 17px;
+    font-size: 16px;
+    max-width: 650px;
 }
 
-.buttons {
+.hero-buttons {
     display: flex;
     flex-wrap: wrap;
-    gap: 12px;
-    margin-top: 25px;
+    gap: 14px;
+    margin-top: 28px;
 }
+
+
+/* PROFILE PHOTO */
+
+.profile-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.profile-photo {
+    width: 290px;
+    height: 290px;
+    max-width: 100%;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 50%;
+    border: 5px solid #2dd4bf;
+    box-shadow: 0 10px 35px rgba(0,0,0,0.25);
+}
+
+
+/* BUTTONS */
 
 .button {
     display: inline-block;
-    background: var(--teal);
+    background: var(--dark-teal);
     color: white;
     text-decoration: none;
-    padding: 11px 22px;
+    padding: 12px 24px;
     border-radius: 6px;
-    font-weight: 600;
     font-size: 14px;
-    transition: background 0.2s;
+    font-weight: 600;
 }
 
 .button:hover {
-    background: #0f766e;
+    background: #115e59;
 }
 
 .button-outline {
     display: inline-block;
-    border: 1px solid #5eead4;
-    color: #5eead4;
+    color: var(--dark-teal);
+    border: 1px solid var(--dark-teal);
     text-decoration: none;
-    padding: 11px 22px;
+    padding: 11px 23px;
     border-radius: 6px;
-    font-weight: 600;
     font-size: 14px;
+    font-weight: 600;
 }
 
 .button-outline:hover {
+    background: #f0fdfa;
+}
+
+.hero .button-outline {
+    color: #ffffff;
+    border-color: #5eead4;
+}
+
+.hero .button-outline:hover {
     background: #1e293b;
 }
+
 
 /* GENERAL SECTIONS */
 
 section {
-    max-width: 1150px;
+    max-width: 1200px;
     margin: auto;
-    padding: 35px 6%;
+    padding: 50px 6%;
 }
 
-h2 {
-    font-size: 28px;
+section h2 {
+    font-size: 29px;
+    line-height: 1.3;
     border-left: 4px solid var(--teal);
     padding-left: 15px;
-    margin-bottom: 20px;
+    margin: 0 0 22px;
+}
+
+section p {
+    color: var(--gray);
 }
 
 .section-description {
-    color: var(--gray);
-    margin-bottom: 25px;
+    max-width: 800px;
+    margin-bottom: 26px;
 }
 
-.text-link {
-    color: #0f766e;
-    font-weight: 600;
-    text-decoration: none;
+
+/* ABOUT SECTION */
+
+.about-card {
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 28px;
 }
 
-.text-link:hover {
-    text-decoration: underline;
+.about-card p:first-child {
+    margin-top: 0;
 }
 
-/* PROJECT CARDS */
+.about-card p {
+    max-width: 900px;
+}
 
-.project-grid {
+.about-card .button {
+    margin-top: 8px;
+}
+
+
+/* FEATURED PROJECTS */
+
+.portfolio-project-grid {
     display: grid;
-    grid-template-columns: repeat(
-        auto-fit, minmax(min(100%, 300px), 1fr)
-    );
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 25px;
-    align-items: start;
+    align-items: stretch;
 }
 
-.project-card {
+.portfolio-project-card {
     background: white;
     border: 1px solid var(--border);
     border-radius: 12px;
     overflow: hidden;
-    max-width: 480px;
-    box-shadow: 0 4px 12px rgba(0,0,0,0.06);
-    transition: transform 0.2s, box-shadow 0.2s;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    transition: transform 0.25s,
+                box-shadow 0.25s;
 }
 
-.project-card:hover {
+.portfolio-project-card:hover {
     transform: translateY(-5px);
-    box-shadow: 0 8px 20px rgba(0,0,0,0.10);
+    box-shadow: 0 8px 22px rgba(0,0,0,0.09);
 }
 
-.project-image {
+.portfolio-project-image {
     width: 100%;
     aspect-ratio: 16/9;
     object-fit: contain;
@@ -219,138 +289,198 @@ h2 {
     border-bottom: 1px solid var(--border);
 }
 
-.project-content {
-    padding: 22px;
+.portfolio-project-content {
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
 }
 
-.project-type {
-    color: #0f766e;
-    font-size: 12px;
-    font-weight: 600;
+.portfolio-project-type {
+    color: var(--dark-teal);
+    font-size: 11px;
+    font-weight: 700;
     letter-spacing: 1px;
 }
 
-.project-content h3 {
-    font-size: 22px;
+.portfolio-project-content h3 {
+    font-size: 21px;
     line-height: 1.4;
-    margin: 10px 0;
+    margin: 12px 0;
 }
 
-.project-description {
-    font-size: 15px;
+.portfolio-project-content p {
     color: var(--gray);
+    font-size: 15px;
+    margin: 0 0 18px;
 }
 
-/* SKILL TAGS */
-
-.tags {
+.portfolio-project-tags {
     display: flex;
     flex-wrap: wrap;
     gap: 8px;
-    margin: 18px 0;
+    margin-bottom: 24px;
 }
 
-.tag {
+.portfolio-project-tags span {
     background: #f1f5f9;
     color: #334155;
-    padding: 5px 12px;
     border-radius: 20px;
+    padding: 5px 12px;
     font-size: 12px;
 }
 
-/* CORE COMPETENCIES */
-
-.competency-grid {
-    display: grid;
-    grid-template-columns: repeat(
-        auto-fit, minmax(min(100%, 220px), 1fr)
-    );
-    gap: 16px;
-}
-
-.competency {
-    background: white;
-    border: 1px solid var(--border);
-    border-top: 3px solid var(--teal);
-    border-radius: 8px;
-    padding: 20px;
-}
-
-.competency h3 {
-    font-size: 17px;
-    margin: 0 0 10px;
-}
-
-.competency p {
-    color: var(--gray);
+.portfolio-project-button {
+    display: inline-block;
+    background: var(--dark-teal);
+    color: white;
+    text-decoration: none;
+    padding: 11px 22px;
+    border-radius: 6px;
+    font-weight: 600;
     font-size: 14px;
-    margin: 0;
+    margin-top: auto;
+    align-self: flex-start;
 }
 
-/* ACHIEVEMENTS */
+.portfolio-project-button:hover {
+    background: #115e59;
+}
 
-.achievement {
+
+/* SKILLS */
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.skill-card {
     background: white;
     border: 1px solid var(--border);
-    border-left: 4px solid #ca8a04;
     border-radius: 10px;
     padding: 24px;
 }
 
-.award-label {
-    color: #a16207;
-    font-size: 12px;
-    font-weight: bold;
-    letter-spacing: 1px;
+.skill-card h3 {
+    color: var(--dark-teal);
+    font-size: 18px;
+    margin: 0 0 16px;
 }
 
-.achievement h3 {
-    margin: 8px 0;
+.skill-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 9px;
 }
 
-.date {
-    color: var(--gray);
+.skill-tags span {
+    background: #f1f5f9;
+    color: #334155;
+    padding: 7px 13px;
+    border-radius: 6px;
     font-size: 13px;
 }
 
-/* CONTACT */
 
-.contact-section {
-    background: var(--navy);
-    color: white;
-    margin-top: 40px;
-    padding: 50px 8%;
-    text-align: center;
+/* ACHIEVEMENTS AND CREDENTIALS */
+
+.highlight-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
 }
 
-.contact-section h2 {
-    border: none;
-    padding: 0;
+.highlight-card {
+    background: white;
+    border: 1px solid var(--border);
+    border-top: 4px solid var(--teal);
+    border-radius: 10px;
+    padding: 26px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.highlight-label {
+    color: var(--dark-teal);
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 1.5px;
+}
+
+.highlight-card h3 {
+    font-size: 22px;
+    margin: 12px 0;
+}
+
+.highlight-card p {
+    font-size: 15px;
     margin-top: 0;
+    margin-bottom: 24px;
 }
 
-.contact-section p {
+.highlight-card .button-outline {
+    margin-top: auto;
+}
+
+
+/* CONTACT SECTION */
+
+.contact-card {
+    background: var(--navy);
+    border-radius: 12px;
+    padding: 40px 30px;
+    text-align: center;
+    color: white;
+}
+
+.contact-card h3 {
+    font-size: 27px;
+    margin: 0 0 15px;
+}
+
+.contact-card p {
     color: #cbd5e1;
-    max-width: 650px;
-    margin: 15px auto;
+    max-width: 700px;
+    margin: 0 auto 25px;
 }
 
 .contact-links {
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
-    gap: 15px;
-    margin-top: 25px;
+    gap: 12px;
 }
+
+.contact-links a {
+    color: white;
+    border: 1px solid #64748b;
+    border-radius: 6px;
+    padding: 11px 22px;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.contact-links a:hover {
+    background: var(--dark-teal);
+    border-color: var(--dark-teal);
+}
+
 
 /* FOOTER */
 
 footer {
-    background: #020617;
+    background: var(--navy);
     color: #cbd5e1;
     text-align: center;
-    padding: 20px;
+    padding: 28px 20px;
     font-size: 13px;
+}
+
+footer p {
+    margin: 5px 0;
 }
 
 footer a {
@@ -358,16 +488,34 @@ footer a {
     text-decoration: none;
 }
 
+
+/* TABLET RESPONSIVENESS */
+
+@media (max-width: 900px) {
+
+    .hero-container {
+        gap: 30px;
+    }
+
+    .profile-photo {
+        width: 230px;
+        height: 230px;
+    }
+
+    .nav-links {
+        gap: 15px;
+    }
+
+}
+
+
 /* MOBILE RESPONSIVENESS */
 
-@media (max-width: 600px) {
-
-    html {
-        scroll-padding-top: 150px;
-    }
+@media (max-width: 700px) {
 
     nav {
         padding: 15px 5%;
+        position: static;
     }
 
     .nav-links {
@@ -379,21 +527,70 @@ footer a {
     }
 
     .hero {
-        padding: 60px 6%;
+        padding: 45px 6%;
+    }
+
+    .hero-container {
+        grid-template-columns: 1fr;
+        text-align: center;
+        gap: 30px;
+    }
+
+    .profile-container {
+        order: -1;
+    }
+
+    .profile-photo {
+        width: 190px;
+        height: 190px;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    .hero h2 {
+        font-size: 22px;
+    }
+
+    .eyebrow {
+        font-size: 10px;
+        letter-spacing: 1.5px;
     }
 
     section {
-        padding: 28px 6%;
+        padding: 35px 5%;
     }
 
-    h2 {
-        font-size: 24px;
+    section h2 {
+        font-size: 25px;
     }
 
-    .project-card {
-        max-width: 100%;
+    .portfolio-project-grid,
+    .skills-grid,
+    .highlight-grid {
+        grid-template-columns: 1fr;
     }
+
+    .portfolio-project-content,
+    .skill-card,
+    .highlight-card,
+    .about-card {
+        padding: 20px;
+    }
+
+    .contact-card {
+        padding: 30px 20px;
+    }
+
 }
+
+
+/* ACCESSIBILITY */
 
 @media (prefers-reduced-motion: reduce) {
 
@@ -401,31 +598,38 @@ footer a {
         scroll-behavior: auto;
     }
 
-    .project-card,
-    .button {
-        transition: none;
+    * {
+        transition: none !important;
     }
+
+    .portfolio-project-card:hover {
+        transform: none;
+    }
+
 }
 
 </style>
 
 </head>
 
+
 <body>
+
 
 <!-- NAVIGATION -->
 
-<nav>
+<nav aria-label="Main navigation">
 
-    <a class="logo" href="#home">PD.</a>
+    <a class="logo" href="./index.html">PD.</a>
 
     <div class="nav-links">
 
         <a href="#home">Home</a>
-        <a href="#about">About</a>
+        <a href="./about.html">About</a>
         <a href="#projects">Projects</a>
         <a href="#skills">Skills</a>
-        <a href="#achievements">Achievements</a>
+        <a href="./achievements.html">Achievements</a>
+        <a href="./credentials.html">Credentials</a>
         <a href="#contact">Contact</a>
 
     </div>
@@ -433,52 +637,67 @@ footer a {
 </nav>
 
 
-<!-- PROFESSIONAL INTRODUCTION -->
+<!-- HERO SECTION -->
 
 <header class="hero" id="home">
 
-    <div class="hero-content">
+    <div class="hero-container">
 
-        <div class="eyebrow">
-            BUSINESS • TECHNOLOGY • ANALYTICS
+        <div class="hero-content">
+
+            <div class="eyebrow">
+                BUSINESS • TECHNOLOGY • ANALYTICS
+            </div>
+
+            <h1>Hi, I'm Praju Dahal.</h1>
+
+            <h2>
+                Connecting Business, Technology &amp; People.
+            </h2>
+
+            <p>
+                Information Systems and Analytics student
+                at Rowan University with experience in
+                enterprise systems, HRIS, business analytics,
+                and strategic problem-solving.
+            </p>
+
+            <p>
+                Passionate about continuous learning and
+                creating meaningful business solutions
+                through technology.
+            </p>
+
+            <div class="hero-buttons">
+
+                <a class="button" href="#projects">
+                    Explore My Work &rarr;
+                </a>
+
+                <a class="button-outline"
+                   href="./Praju_RESUME.pdf"
+                   target="_blank"
+                   rel="noopener noreferrer">
+
+                    View Resume &#8599;
+
+                </a>
+
+            </div>
+
         </div>
 
-        <h1>Hi, I'm Praju Dahal.</h1>
 
-        <h2>
-            Connecting Business, Technology &amp; People.
-        </h2>
+        <!-- PROFILE PHOTO -->
 
-        <p>
-            Information Systems and Analytics student
-            at Rowan University with experience in
-            enterprise systems, HRIS, business analytics,
-            and strategic problem-solving.
-        </p>
+        <div class="profile-container">
 
-        <div class="buttons">
-
-            <a class="button" href="#projects">
-                Explore My Work
-            </a>
-
-            <a class="button-outline"
-               href="https://www.linkedin.com/in/prajudahal/"
-               target="_blank"
-               rel="noopener noreferrer">
-
-                Connect on LinkedIn &#8599;
-
-            </a>
-
-          <a class="button-outline"
-   href="./Praju_RESUME.pdf"
-   target="_blank"
-   rel="noopener noreferrer">
-
-    View Resume &#8599;
-
-</a>
+            <img
+                class="profile-photo"
+                src="./profile.jpg"
+                alt="Professional portrait of Praju Dahal"
+                onerror="this.parentElement.hidden=true; this.closest('.hero-container').style.gridTemplateColumns='1fr';"
+            >
 
         </div>
 
@@ -487,23 +706,39 @@ footer a {
 </header>
 
 
-<!-- BRIEF ABOUT ME -->
+<main>
+
+
+<!-- ABOUT ME -->
 
 <section id="about">
 
     <h2>About Me</h2>
 
-    <p>
-        I am passionate about solving business challenges
-        through technology, analytical thinking, and
-        continuous learning. My background combines
-        enterprise systems experience, business operations,
-        and hands-on analytical projects.
-    </p>
+    <div class="about-card">
 
-    <a class="text-link" href="./about.html">
-    More About Me &rarr;
-</a>
+        <p>
+            I am an Information Systems and Analytics
+            student at Rowan University, graduating in
+            May 2027, with professional experience in
+            Human Resources Information Systems (HRIS),
+            enterprise applications, and business analytics.
+        </p>
+
+        <p>
+            My interests lie at the intersection of
+            business, technology, and organizational
+            improvement. I enjoy understanding business
+            challenges, exploring technology-driven
+            solutions, and transforming information
+            into meaningful insights.
+        </p>
+
+        <a class="button" href="./about.html">
+            More About Me &rarr;
+        </a>
+
+    </div>
 
 </section>
 
@@ -515,54 +750,63 @@ footer a {
     <h2>Featured Projects</h2>
 
     <p class="section-description">
-        Exploring real-world business challenges through
-        technology, analytics, and practical solutions.
+
+        A selection of my independent and academic
+        work demonstrating practical applications
+        of business, technology, analytics,
+        and strategic problem-solving.
+
     </p>
 
-    <div class="project-grid">
+    <div class="portfolio-project-grid">
 
 
-        <!-- PROJECT 01: E-COMMERCE -->
+        <!-- PROJECT 01: POWER BI -->
 
-        <article class="project-card">
+        <article class="portfolio-project-card">
 
             <a href="./ecommerce.html">
 
                 <img
-                    class="project-image"
+                    class="portfolio-project-image"
                     src="./executive-summary.png"
-                    alt="E-Commerce Business Analytics Dashboard"
+                    alt="E-Commerce Power BI Executive Summary Dashboard"
                     loading="lazy"
                 >
 
             </a>
 
-            <div class="project-content">
+            <div class="portfolio-project-content">
 
-                <div class="project-type">
+                <div class="portfolio-project-type">
                     INDEPENDENT PROJECT
                 </div>
 
-                <h3>E-Commerce Business Analytics</h3>
+                <h3>
+                    E-Commerce Business Analytics
+                </h3>
 
-                <p class="project-description">
-                    Analyzed $13.84M in revenue to identify
+                <p>
+                    Analyzed $13.84M in revenue to uncover
                     sales trends, customer behavior,
                     product demand, and strategic
                     business opportunities.
                 </p>
 
-                <div class="tags">
+                <div class="portfolio-project-tags">
 
-                    <span class="tag">Power BI</span>
-                    <span class="tag">Excel</span>
-                    <span class="tag">DAX</span>
-                    <span class="tag">Business Intelligence</span>
+                    <span>Power BI</span>
+                    <span>Excel</span>
+                    <span>DAX</span>
+                    <span>Business Intelligence</span>
 
                 </div>
 
-                <a class="button" href="./ecommerce.html">
+                <a class="portfolio-project-button"
+                   href="./ecommerce.html">
+
                     View Case Study &rarr;
+
                 </a>
 
             </div>
@@ -570,7 +814,62 @@ footer a {
         </article>
 
 
-        <!-- ADD COMPLETED FUTURE PROJECTS HERE -->
+        <!-- PROJECT 02: TABLEAU -->
+
+        <article class="portfolio-project-card">
+
+            <a href="./tableau.html">
+
+                <img
+                    class="portfolio-project-image"
+                    src="./tableau-dashboard.png"
+                    alt="MPJ Maple Corporation Tableau Business Performance Dashboard"
+                    loading="lazy"
+                >
+
+            </a>
+
+            <div class="portfolio-project-content">
+
+                <div class="portfolio-project-type">
+                    ACADEMIC TEAM PROJECT
+                </div>
+
+                <h3>
+                    ERPsim Business Performance
+                    &amp; Strategic Recovery
+                </h3>
+
+                <p>
+                    Independently analyzed €489,688
+                    in simulated revenue to identify
+                    financial risks, operational
+                    inefficiencies, and strategic
+                    recovery opportunities.
+                </p>
+
+                <div class="portfolio-project-tags">
+
+                    <span>Tableau</span>
+                    <span>Excel</span>
+                    <span>ERPsim</span>
+                    <span>Business Strategy</span>
+
+                </div>
+
+                <a class="portfolio-project-button"
+                   href="./tableau.html">
+
+                    View Case Study &rarr;
+
+                </a>
+
+            </div>
+
+        </article>
+
+
+        <!-- FUTURE PROJECTS WILL BE ADDED HERE -->
 
 
     </div>
@@ -578,158 +877,241 @@ footer a {
 </section>
 
 
-<!-- CORE COMPETENCIES -->
+<!-- PROFESSIONAL AND TECHNICAL SKILLS -->
 
 <section id="skills">
 
-    <h2>Core Competencies</h2>
+    <h2>Skills &amp; Competencies</h2>
 
-    <div class="competency-grid">
+    <p class="section-description">
 
-        <article class="competency">
+        A combination of technical knowledge,
+        business understanding, enterprise systems
+        experience, and analytical problem-solving.
+
+    </p>
+
+    <div class="skills-grid">
+
+
+        <!-- ENTERPRISE SYSTEMS -->
+
+        <article class="skill-card">
 
             <h3>Enterprise Systems</h3>
 
-            <p>
-                Oracle HCM Cloud, HRIS, ServiceNow,
-                SharePoint and Jira.
-            </p>
+            <div class="skill-tags">
+
+                <span>Oracle HCM Cloud</span>
+                <span>Redwood UI</span>
+                <span>Visual Builder Studio</span>
+                <span>ServiceNow</span>
+                <span>SharePoint</span>
+                <span>Jira</span>
+                <span>ERPsim</span>
+
+            </div>
 
         </article>
 
-        <article class="competency">
 
-            <h3>Business Analytics</h3>
+        <!-- ANALYTICS -->
 
-            <p>
-                Power BI, Excel, DAX, Power Query,
-                data modeling and visualization.
-            </p>
+        <article class="skill-card">
+
+            <h3>Analytics &amp; Business Intelligence</h3>
+
+            <div class="skill-tags">
+
+                <span>Microsoft Power BI</span>
+                <span>Tableau</span>
+                <span>Microsoft Excel</span>
+                <span>Power Query</span>
+                <span>DAX</span>
+                <span>Data Modeling</span>
+                <span>Data Visualization</span>
+                <span>Dashboard Development</span>
+                <span>Reporting</span>
+
+            </div>
 
         </article>
 
-        <article class="competency">
+
+        <!-- PROGRAMMING -->
+
+        <article class="skill-card">
 
             <h3>Programming &amp; Databases</h3>
 
-            <p>
-                SQL, Python, Java and relational
-                database concepts.
-            </p>
+            <div class="skill-tags">
+
+                <span>SQL</span>
+                <span>Python</span>
+                <span>Java</span>
+                <span>Relational Databases</span>
+
+            </div>
 
         </article>
 
-        <article class="competency">
 
-            <h3>Business &amp; Strategy</h3>
+        <!-- BUSINESS SYSTEMS -->
 
-            <p>
-                Business analysis, data governance,
-                process documentation and
-                strategic problem-solving.
-            </p>
+        <article class="skill-card">
+
+            <h3>Business &amp; Operations</h3>
+
+            <div class="skill-tags">
+
+                <span>Business Analysis</span>
+                <span>HRIS Administration</span>
+                <span>Data Governance</span>
+                <span>Access Provisioning</span>
+                <span>Technical Documentation</span>
+                <span>Service Request Management</span>
+                <span>Financial Analysis</span>
+                <span>Inventory Analysis</span>
+                <span>Strategic Planning</span>
+                <span>Standard Operating Procedures</span>
+
+            </div>
 
         </article>
+
 
     </div>
 
 </section>
 
 
-<!-- SELECTED ACHIEVEMENTS -->
+<!-- ACHIEVEMENTS AND PROFESSIONAL DEVELOPMENT -->
 
 <section id="achievements">
 
-    <h2>Selected Achievements</h2>
+    <h2>Achievements &amp; Professional Development</h2>
 
-    <article class="achievement">
-
-        <div class="award-label">
-            FIRST PLACE WINNER
-        </div>
-
-        <h3>Real-World Strategic Case Competition</h3>
-
-        <div class="date">
-            Rowan University | November 2026
-        </div>
-
-        <p>
-            Collaborated with a team to analyze Fulton Bank's
-            customer retention challenges and present
-            strategic recommendations to improve
-            customer loyalty.
-        </p>
-
-       <a class="text-link" href="./achievements.html">
-    View All Achievements &rarr;
-</a>
-    </article>
-
-</section>
+    <div class="highlight-grid">
 
 
-<!--  Certifications -->
+        <!-- ACHIEVEMENTS -->
 
-<section id="credentials">
+        <article class="highlight-card">
 
-    <h2>Certifications</h2>
+            <div class="highlight-label">
+                ACADEMIC &amp; PROFESSIONAL RECOGNITION
+            </div>
 
-    <p>
-        Selected professional learning credentials
-        in data analytics, business analysis,
-        and operations management.
-    </p>
+            <h3>Achievements</h3>
 
-    <a class="text-link" href="./credentials.html">
-        View Credentials &rarr;
-    </a>
+            <p>
+                First-place strategic business case
+                competition winner with experience
+                analyzing real-world business challenges
+                and presenting technology-driven
+                recommendations.
+            </p>
+
+            <a class="button-outline"
+               href="./achievements.html">
+
+                Explore Achievements &rarr;
+
+            </a>
+
+        </article>
+
+
+        <!-- CREDENTIALS -->
+
+        <article class="highlight-card" id="credentials">
+
+            <div class="highlight-label">
+                CONTINUOUS LEARNING
+            </div>
+
+            <h3>Certifications &amp; Credentials</h3>
+
+            <p>
+                Committed to continuous professional
+                development through coursework,
+                independent learning, and training
+                in business analysis, data analytics,
+                and operations management.
+            </p>
+
+            <a class="button-outline"
+               href="./credentials.html">
+
+                View Credentials &rarr;
+
+            </a>
+
+        </article>
+
+
+    </div>
 
 </section>
 
 
 <!-- CONTACT -->
 
-<div class="contact-section" id="contact">
+<section id="contact">
 
     <h2>Let's Connect</h2>
 
-    <p>
-        Open to professional opportunities,
-        collaboration, and meaningful connections
-        across business and technology.
-    </p>
+    <div class="contact-card">
 
-    <div class="contact-links">
+        <h3>Open to Professional Opportunities</h3>
 
-        <a class="button"
-           href="mailto:prajudahal07@gmail.com">
+        <p>
+            I am interested in opportunities across
+            business, technology, enterprise systems,
+            analytics, and organizational improvement.
+            I welcome professional connections,
+            collaboration, and opportunities to learn
+            and contribute.
+        </p>
 
-            Email Me
+        <div class="contact-links">
 
-        </a>
+            <a href="mailto:prajudahal07@gmail.com">
+                Email Me
+            </a>
 
-        <a class="button-outline"
-           href="https://www.linkedin.com/in/prajudahal/"
-           target="_blank"
-           rel="noopener noreferrer">
+            <a href="https://www.linkedin.com/in/prajudahal/"
+               target="_blank"
+               rel="noopener noreferrer">
 
-            LinkedIn &#8599;
+                LinkedIn &#8599;
 
-        </a>
+            </a>
 
-        <a class="button-outline"
-           href="https://github.com/prajitadahal07-creator"
-           target="_blank"
-           rel="noopener noreferrer">
+            <a href="https://github.com/prajitadahal07-creator"
+               target="_blank"
+               rel="noopener noreferrer">
 
-            GitHub &#8599;
+                GitHub &#8599;
 
-        </a>
+            </a>
+
+            <a href="./Praju_RESUME.pdf"
+               target="_blank"
+               rel="noopener noreferrer">
+
+                View Resume &#8599;
+
+            </a>
+
+        </div>
 
     </div>
 
-</div>
+</section>
+
+
+</main>
 
 
 <!-- FOOTER -->
@@ -737,14 +1119,24 @@ footer a {
 <footer>
 
     <p>
-        Praju Dahal | Professional Portfolio
+        &copy; 2026 Praju Dahal |
+        Professional Portfolio
     </p>
 
-    <a href="#home">
-        Back to Top &uarr;
-    </a>
+    <p>
+        Business • Technology • Analytics
+    </p>
+
+    <p style="margin-top:12px;">
+
+        <a href="#home">
+            Back to Top &uarr;
+        </a>
+
+    </p>
 
 </footer>
+
 
 </body>
 
