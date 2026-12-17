@@ -7,10 +7,10 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 
-<title>ERPsim Business Performance Analysis | Praju Dahal</title>
+<title>Praju Dahal | Professional Portfolio</title>
 
 <meta name="description"
-      content="ERPsim business performance analysis, Tableau dashboard development, and strategic recovery planning by Praju Dahal.">
+      content="Praju Dahal's professional portfolio showcasing business analysis, enterprise systems, technology, analytics, and strategic problem-solving.">
 
 <style>
 
@@ -23,6 +23,7 @@
     --light: #f8fafc;
     --gray: #475569;
     --border: #e2e8f0;
+    --white: #ffffff;
 }
 
 * {
@@ -31,6 +32,7 @@
 
 html {
     scroll-behavior: smooth;
+    scroll-padding-top: 110px;
 }
 
 body {
@@ -39,6 +41,10 @@ body {
     background: var(--light);
     color: var(--navy);
     line-height: 1.7;
+}
+
+a {
+    transition: color 0.2s, background 0.2s;
 }
 
 a:focus-visible {
@@ -57,6 +63,9 @@ nav {
     align-items: center;
     flex-wrap: wrap;
     gap: 15px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
 }
 
 .logo {
@@ -69,11 +78,11 @@ nav {
 .nav-links {
     display: flex;
     flex-wrap: wrap;
-    gap: 20px;
+    gap: 22px;
 }
 
 .nav-links a {
-    color: white;
+    color: #ffffff;
     text-decoration: none;
     font-size: 14px;
 }
@@ -88,433 +97,71 @@ nav {
 .hero {
     background: var(--navy);
     color: white;
-    padding: 65px 8%;
+    padding: 85px 8%;
+}
+
+.hero-container {
+    max-width: 1150px;
+    margin: auto;
+    display: block;
 }
 
 .hero-content {
-    max-width: 1100px;
-    margin: auto;
+    max-width: 850px;
 }
 
 .eyebrow {
     color: #5eead4;
     font-size: 12px;
-    letter-spacing: 2px;
     font-weight: bold;
+    letter-spacing: 2.5px;
 }
 
 .hero h1 {
-    font-size: clamp(32px, 6vw, 48px);
+    font-size: clamp(38px, 5vw, 60px);
     line-height: 1.2;
-    max-width: 950px;
     margin: 18px 0;
 }
 
 .hero h2 {
     color: #5eead4;
-    font-size: 23px;
+    font-size: clamp(20px, 3vw, 28px);
     border: none;
     padding: 0;
+    margin: 15px 0;
 }
 
 .hero p {
     color: #cbd5e1;
-    max-width: 850px;
-    font-size: 17px;
+    font-size: 16px;
+    max-width: 650px;
 }
 
-.tags {
+.hero-buttons {
     display: flex;
     flex-wrap: wrap;
-    gap: 9px;
-    margin: 22px 0;
-}
-
-.tag {
-    background: #1e293b;
-    color: #e2e8f0;
-    border: 1px solid #334155;
-    border-radius: 20px;
-    padding: 6px 14px;
-    font-size: 12px;
+    gap: 14px;
+    margin-top: 28px;
 }
 
 
-/* MAIN CONTENT */
+/* PROFILE PHOTO */
 
-main {
-    max-width: 1200px;
-    margin: auto;
-    padding: 35px 6%;
-}
-
-section {
-    margin-bottom: 45px;
-}
-
-h2 {
-    font-size: 27px;
-    line-height: 1.4;
-    border-left: 4px solid var(--teal);
-    padding-left: 15px;
-    margin-bottom: 20px;
-}
-
-h3 {
-    font-size: 19px;
-    line-height: 1.4;
-}
-
-p, li {
-    color: var(--gray);
-}
-
-.hero p {
-    color: #cbd5e1;
-}
-
-li {
-    margin-bottom: 7px;
-}
-
-.note {
-    color: #64748b;
-    font-size: 13px;
-}
-
-
-/* KPI CARDS */
-
-.kpi-grid {
-    display: grid;
-    grid-template-columns: repeat(
-        auto-fit, minmax(min(100%, 230px), 1fr)
-    );
-    gap: 16px;
-}
-
-.kpi {
-    background: #f0fdfa;
-    border: 1px solid #ccfbf1;
-    border-radius: 9px;
-    padding: 22px 15px;
-    text-align: center;
-}
-
-.kpi strong {
-    color: var(--dark-teal);
-    font-size: 29px;
-}
-
-.kpi p {
-    margin: 5px 0;
-    font-size: 14px;
-}
-
-
-/* MAIN DASHBOARD */
-
-.dashboard-container {
-    background: white;
-    border: 1px solid var(--border);
-    border-radius: 10px;
-    padding: 16px;
-}
-
-.dashboard-image {
-    width: 100%;
-    height: auto;
-    display: block;
-    border-radius: 6px;
-}
-
-.image-caption {
-    text-align: center;
-    font-size: 13px;
-    color: var(--gray);
-    margin-bottom: 0;
-}
-
-
-/* INDIVIDUAL CONTRIBUTION */
-
-.contribution {
-    background: #f0fdfa;
-    border-left: 4px solid var(--teal);
-    padding: 24px;
-    border-radius: 6px;
-}
-
-.contribution p:first-child {
-    margin-top: 0;
-}
-
-.contribution p:last-child {
-    margin-bottom: 0;
-}
-
-
-/* EXPANDABLE TABLEAU ANALYSES */
-
-.analysis-intro {
-    color: var(--gray);
-    margin-bottom: 22px;
-}
-
-.analysis-item {
-    background: white;
-    border: 1px solid var(--border);
-    border-left: 4px solid var(--teal);
-    border-radius: 8px;
-    margin-bottom: 16px;
-    overflow: hidden;
-}
-
-.analysis-item summary {
+.profile-container {
     display: flex;
+    justify-content: center;
     align-items: center;
-    justify-content: space-between;
-    gap: 15px;
-    padding: 20px 24px;
-    cursor: pointer;
-    list-style: none;
-    transition: background 0.2s;
 }
 
-.analysis-item summary::-webkit-details-marker {
-    display: none;
-}
-
-.analysis-item summary:hover {
-    background: #f0fdfa;
-}
-
-.analysis-item summary:focus-visible {
-    outline: 3px solid var(--teal);
-    outline-offset: -4px;
-}
-
-.analysis-item summary::after {
-    content: "+";
-    color: var(--dark-teal);
-    font-size: 26px;
-    font-weight: 500;
-    flex-shrink: 0;
-}
-
-.analysis-item[open] summary::after {
-    content: "−";
-}
-
-.analysis-item[open] summary {
-    background: #f0fdfa;
-    border-bottom: 1px solid var(--border);
-}
-
-.analysis-title {
-    display: block;
-    color: var(--navy);
-    font-size: 18px;
-    font-weight: 700;
-}
-
-.analysis-category {
-    display: block;
-    color: var(--dark-teal);
-    font-size: 12px;
-    font-weight: 600;
-    margin-top: 5px;
-}
-
-.analysis-content {
-    padding: 24px;
-}
-
-.analysis-image {
-    display: block;
-    width: 100%;
-    height: auto;
-    border: 1px solid var(--border);
-    border-radius: 6px;
-    background: white;
-}
-
-.analysis-insights {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 16px;
-    margin-top: 22px;
-}
-
-.insight-card {
-    background: var(--light);
-    border: 1px solid var(--border);
-    border-radius: 7px;
-    padding: 18px;
-}
-
-.insight-card h4 {
-    color: var(--dark-teal);
-    font-size: 15px;
-    margin: 0 0 10px;
-}
-
-.insight-card p {
-    font-size: 14px;
-    line-height: 1.7;
-    margin: 0;
-}
-
-
-/* INFORMATION CARDS */
-
-.card-grid {
-    display: grid;
-    grid-template-columns: repeat(
-        auto-fit, minmax(min(100%, 290px), 1fr)
-    );
-    gap: 18px;
-}
-
-.card {
-    background: white;
-    border: 1px solid var(--border);
-    border-radius: 9px;
-    padding: 22px;
-}
-
-.card h3 {
-    margin-top: 0;
-}
-
-.card p:last-child {
-    margin-bottom: 0;
-}
-
-.card ul {
-    padding-left: 20px;
-    margin-bottom: 0;
-}
-
-
-/* BUSINESS FINDINGS SUMMARY */
-
-.findings-summary {
-    background: white;
-    border: 1px solid var(--border);
-    border-left: 4px solid var(--teal);
-    border-radius: 8px;
-    padding: 24px;
-}
-
-.findings-summary ul {
-    padding-left: 20px;
-    margin: 0;
-}
-
-.findings-summary li {
-    margin-bottom: 14px;
-}
-
-.findings-summary li:last-child {
-    margin-bottom: 0;
-}
-
-.findings-summary strong {
-    color: var(--navy);
-}
-
-
-/* PERFORMANCE TARGET TABLE */
-
-.table-wrapper {
-    overflow-x: auto;
-    background: white;
-    border: 1px solid var(--border);
-    border-radius: 8px;
-}
-
-table {
-    width: 100%;
-    border-collapse: collapse;
-    min-width: 530px;
-}
-
-th {
-    background: var(--navy);
-    color: white;
-    text-align: left;
-    font-size: 14px;
-}
-
-th, td {
-    padding: 15px;
-    border-bottom: 1px solid var(--border);
-}
-
-td {
-    font-size: 14px;
-}
-
-td:last-child {
-    color: var(--dark-teal);
-    font-weight: bold;
-}
-
-tr:last-child td {
-    border-bottom: none;
-}
-
-
-/* IMPLEMENTATION ROADMAP */
-
-.phase {
-    color: var(--dark-teal);
-    font-size: 12px;
-    font-weight: bold;
-    letter-spacing: 1px;
-    margin-bottom: 10px;
-}
-
-
-/* SKILLS */
-
-.skill-tags {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 10px;
-}
-
-.skill {
-    background: white;
-    border: 1px solid var(--border);
-    border-radius: 20px;
-    padding: 8px 16px;
-    font-size: 13px;
-}
-
-
-/* KEY TAKEAWAY */
-
-.takeaway {
-    background: var(--navy);
-    color: white;
-    border-radius: 10px;
-    padding: 28px;
-}
-
-.takeaway h3 {
-    color: #5eead4;
-    margin-top: 0;
-    font-size: 22px;
-}
-
-.takeaway p {
-    color: #cbd5e1;
-}
-
-.takeaway p:last-child {
-    margin-bottom: 0;
+.profile-photo {
+    width: 290px;
+    height: 290px;
+    max-width: 100%;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 50%;
+    border: 5px solid #2dd4bf;
+    box-shadow: 0 10px 35px rgba(0,0,0,0.25);
 }
 
 
@@ -524,11 +171,11 @@ tr:last-child td {
     display: inline-block;
     background: var(--dark-teal);
     color: white;
+    text-decoration: none;
     padding: 12px 24px;
     border-radius: 6px;
-    text-decoration: none;
-    font-weight: 600;
     font-size: 14px;
+    font-weight: 600;
 }
 
 .button:hover {
@@ -537,11 +184,11 @@ tr:last-child td {
 
 .button-outline {
     display: inline-block;
-    border: 1px solid var(--dark-teal);
     color: var(--dark-teal);
+    border: 1px solid var(--dark-teal);
+    text-decoration: none;
     padding: 11px 23px;
     border-radius: 6px;
-    text-decoration: none;
     font-size: 14px;
     font-weight: 600;
 }
@@ -550,11 +197,276 @@ tr:last-child td {
     background: #f0fdfa;
 }
 
-.button-group {
+.hero .button-outline {
+    color: #ffffff;
+    border-color: #5eead4;
+}
+
+.hero .button-outline:hover {
+    background: #1e293b;
+}
+
+
+/* GENERAL SECTIONS */
+
+section {
+    max-width: 1200px;
+    margin: auto;
+    padding: 50px 6%;
+}
+
+section h2 {
+    font-size: 29px;
+    line-height: 1.3;
+    border-left: 4px solid var(--teal);
+    padding-left: 15px;
+    margin: 0 0 22px;
+}
+
+section p {
+    color: var(--gray);
+}
+
+.section-description {
+    max-width: 800px;
+    margin-bottom: 26px;
+}
+
+
+/* ABOUT SECTION */
+
+.about-card {
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 28px;
+}
+
+.about-card p:first-child {
+    margin-top: 0;
+}
+
+.about-card p {
+    max-width: 900px;
+}
+
+.about-card .button {
+    margin-top: 8px;
+}
+
+
+/* FEATURED PROJECTS */
+
+.portfolio-project-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+    align-items: stretch;
+}
+
+.portfolio-project-card {
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    transition: transform 0.25s,
+                box-shadow 0.25s;
+}
+
+.portfolio-project-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 22px rgba(0,0,0,0.09);
+}
+
+.portfolio-project-image {
+    width: 100%;
+    aspect-ratio: 16/9;
+    object-fit: contain;
+    background: #f1f5f9;
+    display: block;
+    border-bottom: 1px solid var(--border);
+}
+
+.portfolio-project-content {
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.portfolio-project-type {
+    color: var(--dark-teal);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.portfolio-project-content h3 {
+    font-size: 21px;
+    line-height: 1.4;
+    margin: 12px 0;
+}
+
+.portfolio-project-content p {
+    color: var(--gray);
+    font-size: 15px;
+    margin: 0 0 18px;
+}
+
+.portfolio-project-tags {
     display: flex;
     flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 24px;
+}
+
+.portfolio-project-tags span {
+    background: #f1f5f9;
+    color: #334155;
+    border-radius: 20px;
+    padding: 5px 12px;
+    font-size: 12px;
+}
+
+.portfolio-project-button {
+    display: inline-block;
+    background: var(--dark-teal);
+    color: white;
+    text-decoration: none;
+    padding: 11px 22px;
+    border-radius: 6px;
+    font-weight: 600;
+    font-size: 14px;
+    margin-top: auto;
+    align-self: flex-start;
+}
+
+.portfolio-project-button:hover {
+    background: #115e59;
+}
+
+
+/* SKILLS */
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.skill-card {
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 24px;
+}
+
+.skill-card h3 {
+    color: var(--dark-teal);
+    font-size: 18px;
+    margin: 0 0 16px;
+}
+
+.skill-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 9px;
+}
+
+.skill-tags span {
+    background: #f1f5f9;
+    color: #334155;
+    padding: 7px 13px;
+    border-radius: 6px;
+    font-size: 13px;
+}
+
+
+/* ACHIEVEMENTS AND CREDENTIALS */
+
+.highlight-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.highlight-card {
+    background: white;
+    border: 1px solid var(--border);
+    border-top: 4px solid var(--teal);
+    border-radius: 10px;
+    padding: 26px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.highlight-label {
+    color: var(--dark-teal);
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 1.5px;
+}
+
+.highlight-card h3 {
+    font-size: 22px;
+    margin: 12px 0;
+}
+
+.highlight-card p {
+    font-size: 15px;
+    margin-top: 0;
+    margin-bottom: 24px;
+}
+
+.highlight-card .button-outline {
+    margin-top: auto;
+}
+
+
+/* CONTACT SECTION */
+
+.contact-card {
+    background: var(--navy);
+    border-radius: 12px;
+    padding: 40px 30px;
+    text-align: center;
+    color: white;
+}
+
+.contact-card h3 {
+    font-size: 27px;
+    margin: 0 0 15px;
+}
+
+.contact-card p {
+    color: #cbd5e1;
+    max-width: 700px;
+    margin: 0 auto 25px;
+}
+
+.contact-links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
     gap: 12px;
-    margin-top: 22px;
+}
+
+.contact-links a {
+    color: white;
+    border: 1px solid #64748b;
+    border-radius: 6px;
+    padding: 11px 22px;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.contact-links a:hover {
+    background: var(--dark-teal);
+    border-color: var(--dark-teal);
 }
 
 
@@ -562,14 +474,13 @@ tr:last-child td {
 
 footer {
     background: var(--navy);
-    color: white;
+    color: #cbd5e1;
     text-align: center;
-    padding: 28px;
+    padding: 28px 20px;
     font-size: 13px;
 }
 
 footer p {
-    color: #cbd5e1;
     margin: 5px 0;
 }
 
@@ -579,12 +490,33 @@ footer a {
 }
 
 
+/* TABLET RESPONSIVENESS */
+
+@media (max-width: 900px) {
+
+    .hero-container {
+        gap: 30px;
+    }
+
+    .profile-photo {
+        width: 230px;
+        height: 230px;
+    }
+
+    .nav-links {
+        gap: 15px;
+    }
+
+}
+
+
 /* MOBILE RESPONSIVENESS */
 
-@media (max-width: 600px) {
+@media (max-width: 700px) {
 
     nav {
         padding: 15px 5%;
+        position: static;
     }
 
     .nav-links {
@@ -599,65 +531,67 @@ footer a {
         padding: 45px 6%;
     }
 
+    .hero-container {
+        grid-template-columns: 1fr;
+        text-align: center;
+        gap: 30px;
+    }
+
+    .profile-container {
+        order: -1;
+    }
+
+    .profile-photo {
+        width: 190px;
+        height: 190px;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+
     .hero h1 {
-        font-size: 32px;
+        font-size: 38px;
     }
 
     .hero h2 {
-        font-size: 21px;
-    }
-
-    main {
-        padding: 25px 5%;
-    }
-
-    h2 {
-        font-size: 23px;
-    }
-
-    .kpi-grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
-
-    .kpi {
-        padding: 18px 10px;
-    }
-
-    .kpi strong {
         font-size: 22px;
     }
 
-    .kpi p {
-        font-size: 12px;
+    .eyebrow {
+        font-size: 10px;
+        letter-spacing: 1.5px;
     }
 
-    .dashboard-container {
-        padding: 8px;
+    section {
+        padding: 35px 5%;
     }
 
-    .analysis-item summary {
-        padding: 16px;
+    section h2 {
+        font-size: 25px;
     }
 
-    .analysis-title {
-        font-size: 16px;
-    }
-
-    .analysis-content {
-        padding: 14px;
-    }
-
-    .analysis-insights {
+    .portfolio-project-grid,
+    .skills-grid,
+    .highlight-grid {
         grid-template-columns: 1fr;
     }
 
-    .contribution,
-    .findings-summary,
-    .takeaway {
+    .portfolio-project-content,
+    .skill-card,
+    .highlight-card,
+    .about-card {
         padding: 20px;
     }
 
+    .contact-card {
+        padding: 30px 20px;
+    }
+
 }
+
+
+/* ACCESSIBILITY */
 
 @media (prefers-reduced-motion: reduce) {
 
@@ -667,6 +601,10 @@ footer a {
 
     * {
         transition: none !important;
+    }
+
+    .portfolio-project-card:hover {
+        transform: none;
     }
 
 }
@@ -687,51 +625,71 @@ footer a {
 
     <div class="nav-links">
 
-        <a href="./index.html">Home</a>
+        <a href="#home">Home</a>
         <a href="./about.html">About</a>
-        <a href="./index.html#projects">Projects</a>
-        <a href="./index.html#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
         <a href="./achievements.html">Achievements</a>
         <a href="./credentials.html">Credentials</a>
-        <a href="./index.html#contact">Contact</a>
+        <a href="#contact">Contact</a>
 
     </div>
 
 </nav>
 
 
-<!-- PROJECT HEADER -->
+<!-- HERO SECTION -->
 
-<header class="hero">
+<header class="hero" id="home">
 
-    <div class="hero-content">
+    <div class="hero-container">
 
-        <div class="eyebrow">
-            ACADEMIC TEAM PROJECT • INDEPENDENT ANALYSIS
+        <div class="hero-content">
+
+            <div class="eyebrow">
+                BUSINESS • TECHNOLOGY • ANALYTICS
+            </div>
+
+            <h1>Hi, I'm Praju Dahal.</h1>
+
+            <h2>
+                Connecting Business, Technology &amp; People.
+            </h2>
+
+            <p>
+                Information Systems and Analytics student
+                at Rowan University with experience in
+                enterprise systems, HRIS, business analytics,
+                and strategic problem-solving.
+            </p>
+
+            <p>
+                Passionate about continuous learning and
+                creating meaningful business solutions
+                through technology.
+            </p>
+
+            <div class="hero-buttons">
+
+                <a class="button" href="#projects">
+                    Explore My Work &rarr;
+                </a>
+
+                <a class="button-outline"
+                   href="./Praju_RESUME.pdf"
+                   target="_blank"
+                   rel="noopener noreferrer">
+
+                    View Resume &#8599;
+
+                </a>
+
+            </div>
+
         </div>
 
-        <h1>
-            ERPsim Business Performance Analysis
-            &amp; Strategic Recovery
-        </h1>
 
-        <h2>MPJ Maple Corporation</h2>
-
-        <p>
-            Evaluating financial and operational performance
-            to identify business challenges and develop
-            a data-driven strategic recovery plan.
-        </p>
-
-        <div class="tags">
-
-            <span class="tag">Tableau</span>
-            <span class="tag">Microsoft Excel</span>
-            <span class="tag">ERPsim</span>
-            <span class="tag">Business Strategy</span>
-            <span class="tag">Financial Analysis</span>
-
-        </div>
+        
 
     </div>
 
@@ -741,1059 +699,402 @@ footer a {
 <main>
 
 
-<!-- PROJECT OVERVIEW -->
+<!-- ABOUT ME -->
 
-<section>
+<section id="about">
 
-    <h2>Project Overview</h2>
+    <h2>About Me</h2>
 
-    <p>
-        This academic ERPsim business simulation involved
-        managing a simulated company, MPJ Maple Corporation,
-        while making business decisions related to inventory,
-        purchasing, pricing, marketing, and financial performance.
-    </p>
-
-    <p>
-        Following the initial simulation, I independently
-        analyzed business performance across 10 rounds
-        to understand why substantial sales revenue did
-        not translate into strong financial performance.
-    </p>
-
-    <p>
-        The analysis supported the development of a revised
-        business strategy focused on operational efficiency,
-        profitability, and sustainable financial performance.
-    </p>
-
-</section>
-
-
-<!-- INDIVIDUAL CONTRIBUTION -->
-
-<section>
-
-    <h2>My Individual Contribution</h2>
-
-    <div class="contribution">
+    <div class="about-card">
 
         <p>
-            Although the ERPsim simulation was conducted
-            as a team-based academic project, I independently
-            completed the Excel data analysis, performance
-            evaluation, Tableau visualizations, and interactive
-            dashboard development.
+            I am an Information Systems and Analytics
+            student at Rowan University, graduating in
+            May 2027, with professional experience in
+            Human Resources Information Systems (HRIS),
+            enterprise applications, and business analytics.
         </p>
 
         <p>
-            My responsibilities included preparing and
-            aggregating simulation data, calculating
-            performance indicators, identifying financial
-            and operational challenges, and developing
-            visualizations to communicate analytical findings.
+            My interests lie at the intersection of
+            business, technology, and organizational
+            improvement. I enjoy understanding business
+            challenges, exploring technology-driven
+            solutions, and transforming information
+            into meaningful insights.
         </p>
 
-        <p>
-            I contributed these findings to the development
-            of a revised business strategy supported by
-            measurable performance targets.
-        </p>
-
-    </div>
-
-</section>
-
-
-<!-- BUSINESS PERFORMANCE KPIs -->
-
-<section>
-
-    <h2>Business Performance Overview</h2>
-
-    <div class="kpi-grid">
-
-        <div class="kpi">
-            <strong>€489,688</strong>
-            <p>Total Revenue</p>
-        </div>
-
-        <div class="kpi">
-            <strong>€61,348</strong>
-            <p>Gross Profit</p>
-        </div>
-
-        <div class="kpi">
-            <strong>12.53%</strong>
-            <p>Gross Profit Margin</p>
-        </div>
-
-        <div class="kpi">
-            <strong>38.5%</strong>
-            <p>Complete Stockout Rate</p>
-        </div>
-
-        <div class="kpi">
-            <strong>€55,560</strong>
-            <p>Marketing Expenses</p>
-        </div>
-
-        <div class="kpi">
-            <strong>€11,541</strong>
-            <p>Final Company Valuation</p>
-        </div>
-
-    </div>
-
-    <p class="note">
-        All financial figures represent simulated business
-        performance from the initial ERPsim attempt.
-    </p>
-
-</section>
-
-
-<!-- MAIN TABLEAU DASHBOARD -->
-
-<section>
-
-    <h2>Tableau Business Performance Dashboard</h2>
-
-    <p>
-        Developed an interactive Tableau dashboard
-        consolidating four major areas of business
-        performance: company valuation, inventory
-        availability, marketing expenditure, and profitability.
-    </p>
-
-    <p>
-        A custom round selector enables users to explore
-        performance across individual simulation rounds
-        within the original Tableau workbook.
-    </p>
-
-    <div class="dashboard-container">
-
-        <a href="./tableau-dashboard.png"
-           target="_blank"
-           rel="noopener noreferrer">
-
-            <img
-                class="dashboard-image"
-                src="./tableau-dashboard.png"
-                alt="MPJ Maple Corporation Tableau dashboard showing company valuation, inventory stockouts, marketing expenses, and gross profit by round"
-                loading="lazy"
-            >
-
+        <a class="button" href="./about.html">
+            More About Me &rarr;
         </a>
 
-        <p class="image-caption">
-            MPJ Maple Corporation — Business Performance Dashboard.
-            Click the image to view it in full size.
-        </p>
-
     </div>
-
-    <p class="note">
-        The image above is a static preview of the
-        interactive Tableau workbook.
-    </p>
 
 </section>
 
 
-<!-- EXPLORE INDIVIDUAL ANALYSES -->
+<!-- FEATURED PROJECTS -->
 
-<section id="individual-analyses">
+<section id="projects">
 
-    <h2>Explore Individual Analyses</h2>
+    <h2>Featured Projects</h2>
 
-    <p class="analysis-intro">
-        Explore the four individual Tableau visualizations
-        for a closer look at the financial and operational
-        findings that informed the strategic recovery plan.
-        Select an analysis below to expand it.
+    <p class="section-description">
+
+        A selection of my independent and academic
+        work demonstrating practical applications
+        of business, technology, analytics,
+        and strategic problem-solving.
+
     </p>
 
+    <div class="portfolio-project-grid">
 
-    <!-- ANALYSIS 01: COMPANY VALUATION -->
 
-    <details class="analysis-item">
+        <!-- PROJECT 01: POWER BI -->
 
-        <summary>
+        <article class="portfolio-project-card">
 
-            <span>
-
-                <span class="analysis-title">
-                    01. Company Valuation Trend
-                </span>
-
-                <span class="analysis-category">
-                    Financial Performance Analysis
-                </span>
-
-            </span>
-
-        </summary>
-
-        <div class="analysis-content">
-
-            <p>
-                Evaluating changes in company valuation
-                across the simulation to identify
-                financial deterioration and business risk.
-            </p>
-
-            <a href="./company-valuation.png"
-               target="_blank"
-               rel="noopener noreferrer">
+            <a href="./ecommerce.html">
 
                 <img
-                    class="analysis-image"
-                    src="./company-valuation.png"
-                    alt="Tableau visualization showing company valuation across 10 simulation rounds"
+                    class="portfolio-project-image"
+                    src="./executive-summary.png"
+                    alt="E-Commerce Power BI Executive Summary Dashboard"
                     loading="lazy"
                 >
 
             </a>
 
-            <p class="image-caption">
-                Click the visualization to view it in full size.
-            </p>
+            <div class="portfolio-project-content">
 
-            <div class="analysis-insights">
+                <div class="portfolio-project-type">
+                    INDEPENDENT PROJECT
+                </div>
 
-                <div class="insight-card">
+                <h3>
+                    E-Commerce Business Analytics
+                </h3>
 
-                    <h4>Key Finding</h4>
+                <p>
+                    Analyzed $13.84M in revenue to uncover
+                    sales trends, customer behavior,
+                    product demand, and strategic
+                    business opportunities.
+                </p>
 
-                    <p>
-                        Company valuation declined from
-                        approximately €1.49 million in Round 1
-                        to €11,541 in Round 10, representing
-                        a decline of approximately 99.23%.
-                        Financial deterioration became
-                        particularly significant after Round 6.
-                    </p>
+                <div class="portfolio-project-tags">
+
+                    <span>Power BI</span>
+                    <span>Excel</span>
+                    <span>DAX</span>
+                    <span>Business Intelligence</span>
 
                 </div>
 
-                <div class="insight-card">
+                <a class="portfolio-project-button"
+                   href="./ecommerce.html">
 
-                    <h4>Business Recommendation</h4>
+                    View Case Study &rarr;
 
-                    <p>
-                        Strengthen financial management by
-                        monitoring company valuation, cash flow,
-                        operating expenses, and bank loans
-                        after every simulation round.
-                    </p>
-
-                </div>
+                </a>
 
             </div>
 
-        </div>
-
-    </details>
+        </article>
 
 
-    <!-- ANALYSIS 02: INVENTORY STOCKOUTS -->
+        <!-- PROJECT 02: TABLEAU -->
 
-    <details class="analysis-item">
+        <article class="portfolio-project-card">
 
-        <summary>
-
-            <span>
-
-                <span class="analysis-title">
-                    02. Complete Inventory Stockouts
-                </span>
-
-                <span class="analysis-category">
-                    Inventory &amp; Operations Analysis
-                </span>
-
-            </span>
-
-        </summary>
-
-        <div class="analysis-content">
-
-            <p>
-                Analyzing inventory availability across
-                simulation steps to identify stockout
-                patterns and replenishment challenges.
-            </p>
-
-            <a href="./inventory-stockouts.png"
-               target="_blank"
-               rel="noopener noreferrer">
+            <a href="./tableau.html">
 
                 <img
-                    class="analysis-image"
-                    src="./inventory-stockouts.png"
-                    alt="Tableau visualization showing complete inventory stockouts by simulation round"
+                    class="portfolio-project-image"
+                    src="./tableau-dashboard.png"
+                    alt="MPJ Maple Corporation Tableau Business Performance Dashboard"
                     loading="lazy"
                 >
 
             </a>
 
-            <p class="image-caption">
-                Click the visualization to view it in full size.
-            </p>
+            <div class="portfolio-project-content">
 
-            <div class="analysis-insights">
+                <div class="portfolio-project-type">
+                    ACADEMIC TEAM PROJECT
+                </div>
 
-                <div class="insight-card">
+                <h3>
+                    ERPsim Business Performance
+                    &amp; Strategic Recovery
+                </h3>
 
-                    <h4>Key Finding</h4>
+                <p>
+                    Independently analyzed €489,688
+                    in simulated revenue to identify
+                    financial risks, operational
+                    inefficiencies, and strategic
+                    recovery opportunities.
+                </p>
 
-                    <p>
-                        Complete stockouts occurred during
-                        77 of 200 simulation steps, resulting
-                        in a complete stockout rate of 38.5%.
-                        Rounds 5 and 10 experienced complete
-                        stockouts throughout all 20 steps
-                        of each round.
-                    </p>
+                <div class="portfolio-project-tags">
+
+                    <span>Tableau</span>
+                    <span>Excel</span>
+                    <span>ERPsim</span>
+                    <span>Business Strategy</span>
 
                 </div>
 
-                <div class="insight-card">
+                <a class="portfolio-project-button"
+                   href="./tableau.html">
 
-                    <h4>Business Recommendation</h4>
+                    View Case Study &rarr;
 
-                    <p>
-                        Implement demand forecasting, safety
-                        stock, and proactive replenishment
-                        practices, with a proposed target of
-                        reducing complete stockouts to 5% or less.
-                    </p>
-
-                </div>
+                </a>
 
             </div>
 
-            <p class="note">
-                A complete stockout refers to a simulation
-                step with zero opening inventory.
-            </p>
-
-        </div>
-
-    </details>
+        </article>
 
 
-    <!-- ANALYSIS 03: MARKETING EXPENSES -->
+        <!-- FUTURE PROJECTS WILL BE ADDED HERE -->
 
-    <details class="analysis-item">
 
-        <summary>
+    </div>
 
-            <span>
+</section>
 
-                <span class="analysis-title">
-                    03. Marketing Expense Trend
-                </span>
 
-                <span class="analysis-category">
-                    Marketing &amp; Cost Efficiency Analysis
-                </span>
+<!-- PROFESSIONAL AND TECHNICAL SKILLS -->
 
-            </span>
+<section id="skills">
 
-        </summary>
+    <h2>Skills &amp; Competencies</h2>
 
-        <div class="analysis-content">
+    <p class="section-description">
+
+        A combination of technical knowledge,
+        business understanding, enterprise systems
+        experience, and analytical problem-solving.
+
+    </p>
+
+    <div class="skills-grid">
+
+
+        <!-- ENTERPRISE SYSTEMS -->
+
+        <article class="skill-card">
+
+            <h3>Enterprise Systems</h3>
+
+            <div class="skill-tags">
+
+                <span>Oracle HCM Cloud</span>
+                <span>Redwood UI</span>
+                <span>Visual Builder Studio</span>
+                <span>ServiceNow</span>
+                <span>SharePoint</span>
+                <span>Jira</span>
+                <span>ERPsim</span>
+
+            </div>
+
+        </article>
+
+
+        <!-- ANALYTICS -->
+
+        <article class="skill-card">
+
+            <h3>Analytics &amp; Business Intelligence</h3>
+
+            <div class="skill-tags">
+
+                <span>Microsoft Power BI</span>
+                <span>Tableau</span>
+                <span>Microsoft Excel</span>
+                <span>Power Query</span>
+                <span>DAX</span>
+                <span>Data Modeling</span>
+                <span>Data Visualization</span>
+                <span>Dashboard Development</span>
+                <span>Reporting</span>
+
+            </div>
+
+        </article>
+
+
+        <!-- PROGRAMMING -->
+
+        <article class="skill-card">
+
+            <h3>Programming &amp; Databases</h3>
+
+            <div class="skill-tags">
+
+                <span>SQL</span>
+                <span>Python</span>
+                <span>Java</span>
+                <span>Relational Databases</span>
+
+            </div>
+
+        </article>
+
+
+        <!-- BUSINESS SYSTEMS -->
+
+        <article class="skill-card">
+
+            <h3>Business &amp; Operations</h3>
+
+            <div class="skill-tags">
+
+                <span>Business Analysis</span>
+                <span>HRIS Administration</span>
+                <span>Data Governance</span>
+                <span>Access Provisioning</span>
+                <span>Technical Documentation</span>
+                <span>Service Request Management</span>
+                <span>Financial Analysis</span>
+                <span>Inventory Analysis</span>
+                <span>Strategic Planning</span>
+                <span>Standard Operating Procedures</span>
+
+            </div>
+
+        </article>
+
+
+    </div>
+
+</section>
+
+
+<!-- ACHIEVEMENTS AND PROFESSIONAL DEVELOPMENT -->
+
+<section id="achievements">
+
+    <h2>Achievements &amp; Professional Development</h2>
+
+    <div class="highlight-grid">
+
+
+        <!-- ACHIEVEMENTS -->
+
+        <article class="highlight-card">
+
+            <div class="highlight-label">
+                ACADEMIC &amp; PROFESSIONAL RECOGNITION
+            </div>
+
+            <h3>Achievements</h3>
 
             <p>
-                Evaluating marketing expenditure patterns
-                to identify spending concentration and
-                opportunities for stronger budget management.
+                First-place strategic business case
+                competition winner with experience
+                analyzing real-world business challenges
+                and presenting technology-driven
+                recommendations.
             </p>
 
-            <a href="./marketing-expenses.png"
-               target="_blank"
-               rel="noopener noreferrer">
+            <a class="button-outline"
+               href="./achievements.html">
 
-                <img
-                    class="analysis-image"
-                    src="./marketing-expenses.png"
-                    alt="Tableau visualization showing marketing expenditure across simulation rounds"
-                    loading="lazy"
-                >
+                Explore Achievements &rarr;
 
             </a>
 
-            <p class="image-caption">
-                Click the visualization to view it in full size.
-            </p>
+        </article>
 
-            <div class="analysis-insights">
 
-                <div class="insight-card">
+        <!-- CREDENTIALS -->
 
-                    <h4>Key Finding</h4>
+        <article class="highlight-card" id="credentials">
 
-                    <p>
-                        Total marketing expenditure reached
-                        €55,560, with approximately 77.4%
-                        concentrated in Round 7 alone.
-                        Marketing expenses in that round
-                        exceeded gross profit by €30,872.
-                    </p>
-
-                </div>
-
-                <div class="insight-card">
-
-                    <h4>Business Recommendation</h4>
-
-                    <p>
-                        Establish a marketing budget of
-                        approximately 5% of revenue and
-                        prioritize campaigns for products
-                        with sufficient inventory and
-                        stronger profit margins.
-                    </p>
-
-                </div>
-
+            <div class="highlight-label">
+                CONTINUOUS LEARNING
             </div>
 
-        </div>
-
-    </details>
-
-
-    <!-- ANALYSIS 04: GROSS PROFIT -->
-
-    <details class="analysis-item">
-
-        <summary>
-
-            <span>
-
-                <span class="analysis-title">
-                    04. Gross Profit by Round
-                </span>
-
-                <span class="analysis-category">
-                    Sales &amp; Profitability Analysis
-                </span>
-
-            </span>
-
-        </summary>
-
-        <div class="analysis-content">
+            <h3>Certifications &amp; Credentials</h3>
 
             <p>
-                Evaluating gross profitability across
-                simulation rounds to identify opportunities
-                for improved pricing and purchasing decisions.
+                Committed to continuous professional
+                development through coursework,
+                independent learning, and training
+                in business analysis, data analytics,
+                and operations management.
             </p>
 
-            <a href="./gross-profit.png"
-               target="_blank"
-               rel="noopener noreferrer">
+            <a class="button-outline"
+               href="./credentials.html">
 
-                <img
-                    class="analysis-image"
-                    src="./gross-profit.png"
-                    alt="Tableau visualization showing gross profit across 10 simulation rounds"
-                    loading="lazy"
-                >
+                View Credentials &rarr;
 
             </a>
 
-            <p class="image-caption">
-                Click the visualization to view it in full size.
-            </p>
+        </article>
 
-            <div class="analysis-insights">
-
-                <div class="insight-card">
-
-                    <h4>Key Finding</h4>
-
-                    <p>
-                        Despite generating €489,688 in revenue,
-                        the company achieved a gross profit
-                        of €61,348 and a gross profit margin
-                        of only 12.53%.
-                        Round 9 recorded negative gross profit.
-                    </p>
-
-                </div>
-
-                <div class="insight-card">
-
-                    <h4>Business Recommendation</h4>
-
-                    <p>
-                        Evaluate product-level profitability,
-                        optimize selling prices, and control
-                        purchasing costs, with a proposed
-                        gross profit margin target of at least 20%.
-                    </p>
-
-                </div>
-
-            </div>
-
-        </div>
-
-    </details>
-
-</section>
-
-
-<!-- PROJECT SCOPE -->
-
-<section>
-
-    <h2>Project Scope</h2>
-
-    <div class="kpi-grid">
-
-        <div class="kpi">
-            <strong>10</strong>
-            <p>Simulation Rounds</p>
-        </div>
-
-        <div class="kpi">
-            <strong>200</strong>
-            <p>Simulation Steps</p>
-        </div>
-
-        <div class="kpi">
-            <strong>9</strong>
-            <p>Excel Worksheets</p>
-        </div>
-
-        <div class="kpi">
-            <strong>4</strong>
-            <p>Tableau Visualizations</p>
-        </div>
-
-        <div class="kpi">
-            <strong>1</strong>
-            <p>Interactive Dashboard</p>
-        </div>
 
     </div>
 
 </section>
 
 
-<!-- ANALYTICAL METHODOLOGY -->
+<!-- CONTACT -->
 
-<section>
+<section id="contact">
 
-    <h2>Analytical Methodology</h2>
+    <h2>Let's Connect</h2>
 
-    <div class="card-grid">
+    <div class="contact-card">
 
-        <article class="card">
-
-            <h3>01. Data Preparation</h3>
-
-            <p>
-                Prepared and organized company valuation,
-                inventory, marketing expense, and sales
-                data using Microsoft Excel.
-            </p>
-
-        </article>
-
-
-        <article class="card">
-
-            <h3>02. Data Aggregation</h3>
-
-            <p>
-                Created analytical summary tables to
-                evaluate financial and operational
-                performance across simulation rounds.
-            </p>
-
-        </article>
-
-
-        <article class="card">
-
-            <h3>03. Performance Analysis</h3>
-
-            <p>
-                Evaluated key business indicators to
-                identify operational inefficiencies,
-                financial risks, and profitability challenges.
-            </p>
-
-        </article>
-
-
-        <article class="card">
-
-            <h3>04. Dashboard Development</h3>
-
-            <p>
-                Developed four Tableau visualizations
-                and a consolidated dashboard with
-                calculated fields and parameter-based
-                round filtering.
-            </p>
-
-        </article>
-
-
-        <article class="card">
-
-            <h3>05. Business Interpretation</h3>
-
-            <p>
-                Interpreted financial and operational
-                trends to identify opportunities for
-                business improvement.
-            </p>
-
-        </article>
-
-
-        <article class="card">
-
-            <h3>06. Strategic Planning</h3>
-
-            <p>
-                Translated analytical findings into
-                proposed business recommendations
-                and measurable performance targets.
-            </p>
-
-        </article>
-
-    </div>
-
-</section>
-
-
-<!-- KEY BUSINESS FINDINGS -->
-
-<section>
-
-    <h2>Key Business Findings</h2>
-
-    <div class="findings-summary">
-
-        <ul>
-
-            <li>
-                <strong>Financial instability:</strong>
-                The substantial decline in company valuation
-                highlighted the need for stronger financial
-                monitoring and expenditure controls.
-            </li>
-
-            <li>
-                <strong>Inventory inefficiencies:</strong>
-                Frequent complete stockouts created a
-                significant risk of missed sales opportunities.
-            </li>
-
-            <li>
-                <strong>Marketing inefficiencies:</strong>
-                Concentrated marketing expenditure placed
-                additional pressure on financial performance.
-            </li>
-
-            <li>
-                <strong>Profitability challenges:</strong>
-                Weak gross margins highlighted opportunities
-                to improve pricing and purchasing decisions.
-            </li>
-
-        </ul>
-
-    </div>
-
-</section>
-
-
-<!-- STRATEGIC RECOVERY PLAN -->
-
-<section>
-
-    <h2>Strategic Recovery Plan</h2>
-
-    <p>
-        Based on the analytical findings, the proposed
-        recovery strategy focused on four interconnected
-        areas of business performance.
-    </p>
-
-    <div class="card-grid">
-
-
-        <article class="card">
-
-            <h3>Inventory Management</h3>
-
-            <ul>
-
-                <li>Forecast customer demand.</li>
-
-                <li>Maintain appropriate safety stock.</li>
-
-                <li>Implement proactive replenishment.</li>
-
-                <li>Monitor inventory availability.</li>
-
-            </ul>
-
-        </article>
-
-
-        <article class="card">
-
-            <h3>Marketing Efficiency</h3>
-
-            <ul>
-
-                <li>
-                    Limit spending to approximately
-                    5% of revenue.
-                </li>
-
-                <li>
-                    Prioritize products with sufficient inventory.
-                </li>
-
-                <li>
-                    Focus on products with stronger profit margins.
-                </li>
-
-            </ul>
-
-        </article>
-
-
-        <article class="card">
-
-            <h3>Pricing &amp; Purchasing</h3>
-
-            <ul>
-
-                <li>Evaluate product-level profitability.</li>
-
-                <li>Adjust selling prices when necessary.</li>
-
-                <li>Control purchasing costs.</li>
-
-                <li>Improve gross profit margins.</li>
-
-            </ul>
-
-        </article>
-
-
-        <article class="card">
-
-            <h3>Financial Management</h3>
-
-            <ul>
-
-                <li>Monitor cash flow and working capital.</li>
-
-                <li>Evaluate bank loans and operating expenses.</li>
-
-                <li>Track company valuation after every round.</li>
-
-                <li>Prioritize sustainable profitability.</li>
-
-            </ul>
-
-        </article>
-
-    </div>
-
-</section>
-
-
-<!-- PROPOSED PERFORMANCE TARGETS -->
-
-<section>
-
-    <h2>Proposed Performance Targets</h2>
-
-    <p>
-        Established measurable objectives to guide
-        strategic decision-making during a subsequent
-        simulation attempt.
-    </p>
-
-    <div class="table-wrapper">
-
-        <table>
-
-            <thead>
-
-                <tr>
-
-                    <th scope="col">
-                        Performance Indicator
-                    </th>
-
-                    <th scope="col">
-                        Initial Performance
-                    </th>
-
-                    <th scope="col">
-                        Proposed Target
-                    </th>
-
-                </tr>
-
-            </thead>
-
-            <tbody>
-
-                <tr>
-                    <td>Complete Stockout Rate</td>
-                    <td>38.5%</td>
-                    <td>≤5%</td>
-                </tr>
-
-                <tr>
-                    <td>Gross Profit Margin</td>
-                    <td>12.53%</td>
-                    <td>≥20%</td>
-                </tr>
-
-                <tr>
-                    <td>Marketing as % of Revenue</td>
-                    <td>11.35%</td>
-                    <td>Approximately 5%</td>
-                </tr>
-
-                <tr>
-                    <td>Cumulative Profit</td>
-                    <td>Not reported</td>
-                    <td>≥€50,000</td>
-                </tr>
-
-                <tr>
-                    <td>Competition Ranking</td>
-                    <td>Not reported</td>
-                    <td>Top 2 Teams</td>
-                </tr>
-
-            </tbody>
-
-        </table>
-
-    </div>
-
-    <p class="note">
-        These targets represent proposed improvements
-        for a subsequent simulation attempt and are
-        not achieved results.
-    </p>
-
-</section>
-
-
-<!-- IMPLEMENTATION ROADMAP -->
-
-<section>
-
-    <h2>Strategic Implementation Roadmap</h2>
-
-    <div class="card-grid">
-
-
-        <article class="card">
-
-            <div class="phase">PHASE 01</div>
-
-            <h3>Early Rounds</h3>
-
-            <p>
-                Establish inventory levels, understand
-                customer demand, and maintain
-                operational stability.
-            </p>
-
-        </article>
-
-
-        <article class="card">
-
-            <div class="phase">PHASE 02</div>
-
-            <h3>Middle Rounds</h3>
-
-            <p>
-                Optimize purchasing, pricing,
-                marketing expenditure, and
-                product-level profitability.
-            </p>
-
-        </article>
-
-
-        <article class="card">
-
-            <div class="phase">PHASE 03</div>
-
-            <h3>Final Rounds</h3>
-
-            <p>
-                Prioritize cash management,
-                financial stability, and
-                sustainable profitability.
-            </p>
-
-        </article>
-
-    </div>
-
-</section>
-
-
-<!-- SKILLS DEMONSTRATED -->
-
-<section>
-
-    <h2>Skills Demonstrated</h2>
-
-    <div class="skill-tags">
-
-        <span class="skill">Tableau</span>
-
-        <span class="skill">Microsoft Excel</span>
-
-        <span class="skill">ERPsim</span>
-
-        <span class="skill">Business Analysis</span>
-
-        <span class="skill">Financial Analysis</span>
-
-        <span class="skill">Data Visualization</span>
-
-        <span class="skill">Data Preparation</span>
-
-        <span class="skill">Dashboard Development</span>
-
-        <span class="skill">KPI Analysis</span>
-
-        <span class="skill">Inventory Management</span>
-
-        <span class="skill">Marketing Analysis</span>
-
-        <span class="skill">Business Intelligence</span>
-
-        <span class="skill">Strategic Planning</span>
-
-        <span class="skill">Team Collaboration</span>
-
-        <span class="skill">Business Communication</span>
-
-    </div>
-
-</section>
-
-
-<!-- KEY TAKEAWAY -->
-
-<section>
-
-    <h2>Key Takeaway</h2>
-
-    <div class="takeaway">
-
-        <h3>
-            Revenue Alone Does Not Guarantee Business Success.
-        </h3>
+        <h3>Open to Professional Opportunities</h3>
 
         <p>
-            This project demonstrated the importance of
-            balancing inventory availability, marketing
-            efficiency, pricing decisions, profitability,
-            and financial stability.
+            I am interested in opportunities across
+            business, technology, enterprise systems,
+            analytics, and organizational improvement.
+            I welcome professional connections,
+            collaboration, and opportunities to learn
+            and contribute.
         </p>
 
-        <p>
-            Through independent analytical work within a
-            collaborative business simulation, I strengthened
-            my ability to transform complex business data
-            into practical recommendations and measurable
-            strategic objectives.
-        </p>
+        <div class="contact-links">
 
-    </div>
+            <a href="mailto:prajudahal07@gmail.com">
+                Email Me
+            </a>
 
-</section>
+            <a href="https://www.linkedin.com/in/prajudahal/"
+               target="_blank"
+               rel="noopener noreferrer">
 
+                LinkedIn &#8599;
 
-<!-- ACADEMIC ATTRIBUTION -->
+            </a>
 
-<section>
+            <a href="https://github.com/prajitadahal07-creator"
+               target="_blank"
+               rel="noopener noreferrer">
 
-    <h2>Academic Attribution</h2>
+                GitHub &#8599;
 
-    <p class="note">
-        This project was completed as part of an academic
-        ERPsim business simulation at Rowan University.
-        The simulation dataset was provided by the course
-        instructor.
-    </p>
+            </a>
 
-    <p class="note">
-        Business simulation activities were completed
-        collaboratively, while the Excel analysis and
-        Tableau dashboard development were independently
-        completed by Praju Dahal.
-    </p>
+            <a href="./Praju_RESUME.pdf"
+               target="_blank"
+               rel="noopener noreferrer">
 
-    <p class="note">
-        MPJ Maple Corporation is a simulated company.
-        All financial figures are educational simulation
-        results rather than real-world company financial data.
-    </p>
+                View Resume &#8599;
 
-</section>
+            </a>
 
-
-<!-- PROJECT LINKS -->
-
-<section>
-
-    <h2>Explore the Project</h2>
-
-    <p>
-        View the project documentation, analytical methodology,
-        and strategic business recommendations on GitHub.
-    </p>
-
-    <div class="button-group">
-
-        <a class="button"
-           href="https://github.com/prajitadahal07-creator/ERPsim-Business-Performance-Analysis"
-           target="_blank"
-           rel="noopener noreferrer">
-
-            View Full Project on GitHub &#8599;
-
-        </a>
-
-        <a class="button-outline"
-           href="./index.html#projects">
-
-            &larr; Back to Projects
-
-        </a>
+        </div>
 
     </div>
 
@@ -1818,8 +1119,8 @@ footer a {
 
     <p style="margin-top:12px;">
 
-        <a href="./index.html">
-            Return to Homepage
+        <a href="#home">
+            Back to Top &uarr;
         </a>
 
     </p>
