@@ -10,13 +10,16 @@
 <title>ERPsim Business Performance Analysis | Praju Dahal</title>
 
 <meta name="description"
-      content="ERPsim business performance analysis and strategic recovery planning using Excel and Tableau by Praju Dahal.">
+      content="ERPsim business performance analysis, Tableau dashboard development, and strategic recovery planning by Praju Dahal.">
 
 <style>
+
+/* GLOBAL STYLING */
 
 :root {
     --navy: #0f172a;
     --teal: #0d9488;
+    --dark-teal: #0f766e;
     --light: #f8fafc;
     --gray: #475569;
     --border: #e2e8f0;
@@ -38,6 +41,12 @@ body {
     line-height: 1.7;
 }
 
+a:focus-visible {
+    outline: 3px solid #2dd4bf;
+    outline-offset: 4px;
+}
+
+
 /* NAVIGATION */
 
 nav {
@@ -52,7 +61,7 @@ nav {
 
 .logo {
     color: #5eead4;
-    font-size: 25px;
+    font-size: 27px;
     font-weight: bold;
     text-decoration: none;
 }
@@ -73,7 +82,8 @@ nav {
     color: #5eead4;
 }
 
-/* HERO */
+
+/* HERO SECTION */
 
 .hero {
     background: var(--navy);
@@ -109,7 +119,7 @@ nav {
 
 .hero p {
     color: #cbd5e1;
-    max-width: 800px;
+    max-width: 850px;
     font-size: 17px;
 }
 
@@ -129,6 +139,7 @@ nav {
     font-size: 12px;
 }
 
+
 /* MAIN CONTENT */
 
 main {
@@ -143,6 +154,7 @@ section {
 
 h2 {
     font-size: 27px;
+    line-height: 1.4;
     border-left: 4px solid var(--teal);
     padding-left: 15px;
     margin-bottom: 20px;
@@ -165,6 +177,12 @@ li {
     margin-bottom: 7px;
 }
 
+.note {
+    color: #64748b;
+    font-size: 13px;
+}
+
+
 /* KPI CARDS */
 
 .kpi-grid {
@@ -184,7 +202,7 @@ li {
 }
 
 .kpi strong {
-    color: #0f766e;
+    color: var(--dark-teal);
     font-size: 29px;
 }
 
@@ -193,7 +211,8 @@ li {
     font-size: 14px;
 }
 
-/* DASHBOARD */
+
+/* MAIN DASHBOARD */
 
 .dashboard-container {
     background: white;
@@ -215,6 +234,137 @@ li {
     color: var(--gray);
     margin-bottom: 0;
 }
+
+
+/* INDIVIDUAL CONTRIBUTION */
+
+.contribution {
+    background: #f0fdfa;
+    border-left: 4px solid var(--teal);
+    padding: 24px;
+    border-radius: 6px;
+}
+
+.contribution p:first-child {
+    margin-top: 0;
+}
+
+.contribution p:last-child {
+    margin-bottom: 0;
+}
+
+
+/* EXPANDABLE TABLEAU ANALYSES */
+
+.analysis-intro {
+    color: var(--gray);
+    margin-bottom: 22px;
+}
+
+.analysis-item {
+    background: white;
+    border: 1px solid var(--border);
+    border-left: 4px solid var(--teal);
+    border-radius: 8px;
+    margin-bottom: 16px;
+    overflow: hidden;
+}
+
+.analysis-item summary {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    padding: 20px 24px;
+    cursor: pointer;
+    list-style: none;
+    transition: background 0.2s;
+}
+
+.analysis-item summary::-webkit-details-marker {
+    display: none;
+}
+
+.analysis-item summary:hover {
+    background: #f0fdfa;
+}
+
+.analysis-item summary:focus-visible {
+    outline: 3px solid var(--teal);
+    outline-offset: -4px;
+}
+
+.analysis-item summary::after {
+    content: "+";
+    color: var(--dark-teal);
+    font-size: 26px;
+    font-weight: 500;
+    flex-shrink: 0;
+}
+
+.analysis-item[open] summary::after {
+    content: "−";
+}
+
+.analysis-item[open] summary {
+    background: #f0fdfa;
+    border-bottom: 1px solid var(--border);
+}
+
+.analysis-title {
+    display: block;
+    color: var(--navy);
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.analysis-category {
+    display: block;
+    color: var(--dark-teal);
+    font-size: 12px;
+    font-weight: 600;
+    margin-top: 5px;
+}
+
+.analysis-content {
+    padding: 24px;
+}
+
+.analysis-image {
+    display: block;
+    width: 100%;
+    height: auto;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    background: white;
+}
+
+.analysis-insights {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+    margin-top: 22px;
+}
+
+.insight-card {
+    background: var(--light);
+    border: 1px solid var(--border);
+    border-radius: 7px;
+    padding: 18px;
+}
+
+.insight-card h4 {
+    color: var(--dark-teal);
+    font-size: 15px;
+    margin: 0 0 10px;
+}
+
+.insight-card p {
+    font-size: 14px;
+    line-height: 1.7;
+    margin: 0;
+}
+
 
 /* INFORMATION CARDS */
 
@@ -241,31 +391,39 @@ li {
     margin-bottom: 0;
 }
 
-.contribution {
-    background: #f0fdfa;
-    border-left: 4px solid var(--teal);
-    padding: 22px;
-    border-radius: 6px;
+.card ul {
+    padding-left: 20px;
+    margin-bottom: 0;
 }
 
-/* FINDINGS */
 
-.finding {
+/* BUSINESS FINDINGS SUMMARY */
+
+.findings-summary {
     background: white;
     border: 1px solid var(--border);
     border-left: 4px solid var(--teal);
-    padding: 20px 24px;
-    border-radius: 7px;
-    margin-bottom: 16px;
+    border-radius: 8px;
+    padding: 24px;
 }
 
-.finding h3 {
-    margin-top: 0;
+.findings-summary ul {
+    padding-left: 20px;
+    margin: 0;
 }
 
-.finding p:last-child {
+.findings-summary li {
+    margin-bottom: 14px;
+}
+
+.findings-summary li:last-child {
     margin-bottom: 0;
 }
+
+.findings-summary strong {
+    color: var(--navy);
+}
+
 
 /* PERFORMANCE TARGET TABLE */
 
@@ -299,7 +457,7 @@ td {
 }
 
 td:last-child {
-    color: #0f766e;
+    color: var(--dark-teal);
     font-weight: bold;
 }
 
@@ -307,19 +465,17 @@ tr:last-child td {
     border-bottom: none;
 }
 
-.note {
-    color: #64748b;
-    font-size: 13px;
-}
 
-/* ROADMAP */
+/* IMPLEMENTATION ROADMAP */
 
 .phase {
-    color: #0f766e;
+    color: var(--dark-teal);
     font-size: 12px;
     font-weight: bold;
     letter-spacing: 1px;
+    margin-bottom: 10px;
 }
+
 
 /* SKILLS */
 
@@ -337,11 +493,36 @@ tr:last-child td {
     font-size: 13px;
 }
 
+
+/* KEY TAKEAWAY */
+
+.takeaway {
+    background: var(--navy);
+    color: white;
+    border-radius: 10px;
+    padding: 28px;
+}
+
+.takeaway h3 {
+    color: #5eead4;
+    margin-top: 0;
+    font-size: 22px;
+}
+
+.takeaway p {
+    color: #cbd5e1;
+}
+
+.takeaway p:last-child {
+    margin-bottom: 0;
+}
+
+
 /* BUTTONS */
 
 .button {
     display: inline-block;
-    background: #0f766e;
+    background: var(--dark-teal);
     color: white;
     padding: 12px 24px;
     border-radius: 6px;
@@ -356,8 +537,8 @@ tr:last-child td {
 
 .button-outline {
     display: inline-block;
-    border: 1px solid #0f766e;
-    color: #0f766e;
+    border: 1px solid var(--dark-teal);
+    color: var(--dark-teal);
     padding: 11px 23px;
     border-radius: 6px;
     text-decoration: none;
@@ -376,18 +557,20 @@ tr:last-child td {
     margin-top: 22px;
 }
 
+
 /* FOOTER */
 
 footer {
     background: var(--navy);
     color: white;
     text-align: center;
-    padding: 25px;
+    padding: 28px;
     font-size: 13px;
 }
 
 footer p {
     color: #cbd5e1;
+    margin: 5px 0;
 }
 
 footer a {
@@ -395,7 +578,8 @@ footer a {
     text-decoration: none;
 }
 
-/* MOBILE */
+
+/* MOBILE RESPONSIVENESS */
 
 @media (max-width: 600px) {
 
@@ -415,6 +599,14 @@ footer a {
         padding: 45px 6%;
     }
 
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .hero h2 {
+        font-size: 21px;
+    }
+
     main {
         padding: 25px 5%;
     }
@@ -425,6 +617,10 @@ footer a {
 
     .kpi-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .kpi {
+        padding: 18px 10px;
     }
 
     .kpi strong {
@@ -438,6 +634,29 @@ footer a {
     .dashboard-container {
         padding: 8px;
     }
+
+    .analysis-item summary {
+        padding: 16px;
+    }
+
+    .analysis-title {
+        font-size: 16px;
+    }
+
+    .analysis-content {
+        padding: 14px;
+    }
+
+    .analysis-insights {
+        grid-template-columns: 1fr;
+    }
+
+    .contribution,
+    .findings-summary,
+    .takeaway {
+        padding: 20px;
+    }
+
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -446,17 +665,23 @@ footer a {
         scroll-behavior: auto;
     }
 
+    * {
+        transition: none !important;
+    }
+
 }
 
 </style>
 
 </head>
 
+
 <body>
+
 
 <!-- NAVIGATION -->
 
-<nav>
+<nav aria-label="Main navigation">
 
     <a class="logo" href="./index.html">PD.</a>
 
@@ -539,13 +764,48 @@ footer a {
     <p>
         The analysis supported the development of a revised
         business strategy focused on operational efficiency,
-        profitability, and sustainable financial growth.
+        profitability, and sustainable financial performance.
     </p>
 
 </section>
 
 
-<!-- BUSINESS PERFORMANCE -->
+<!-- INDIVIDUAL CONTRIBUTION -->
+
+<section>
+
+    <h2>My Individual Contribution</h2>
+
+    <div class="contribution">
+
+        <p>
+            Although the ERPsim simulation was conducted
+            as a team-based academic project, I independently
+            completed the Excel data analysis, performance
+            evaluation, Tableau visualizations, and interactive
+            dashboard development.
+        </p>
+
+        <p>
+            My responsibilities included preparing and
+            aggregating simulation data, calculating
+            performance indicators, identifying financial
+            and operational challenges, and developing
+            visualizations to communicate analytical findings.
+        </p>
+
+        <p>
+            I contributed these findings to the development
+            of a revised business strategy supported by
+            measurable performance targets.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- BUSINESS PERFORMANCE KPIs -->
 
 <section>
 
@@ -593,17 +853,23 @@ footer a {
 </section>
 
 
-<!-- TABLEAU DASHBOARD -->
+<!-- MAIN TABLEAU DASHBOARD -->
 
 <section>
 
-    <h2>Interactive Tableau Dashboard</h2>
+    <h2>Tableau Business Performance Dashboard</h2>
 
     <p>
-        Developed an interactive dashboard consolidating
-        four major areas of business performance.
+        Developed an interactive Tableau dashboard
+        consolidating four major areas of business
+        performance: company valuation, inventory
+        availability, marketing expenditure, and profitability.
+    </p>
+
+    <p>
         A custom round selector enables users to explore
-        performance across individual simulation rounds.
+        performance across individual simulation rounds
+        within the original Tableau workbook.
     </p>
 
     <div class="dashboard-container">
@@ -622,7 +888,7 @@ footer a {
         </a>
 
         <p class="image-caption">
-            Tableau Business Performance Dashboard.
+            MPJ Maple Corporation — Business Performance Dashboard.
             Click the image to view it in full size.
         </p>
 
@@ -636,35 +902,350 @@ footer a {
 </section>
 
 
-<!-- INDIVIDUAL CONTRIBUTION -->
+<!-- EXPLORE INDIVIDUAL ANALYSES -->
 
-<section>
+<section id="individual-analyses">
 
-    <h2>My Individual Contribution</h2>
+    <h2>Explore Individual Analyses</h2>
 
-    <div class="contribution">
+    <p class="analysis-intro">
+        Explore the four individual Tableau visualizations
+        for a closer look at the financial and operational
+        findings that informed the strategic recovery plan.
+        Select an analysis below to expand it.
+    </p>
 
-        <p>
-            Although the ERPsim simulation was conducted
-            as a team-based academic project, I independently
-            completed the Excel data analysis, performance
-            evaluation, Tableau visualizations, and interactive
-            dashboard development.
-        </p>
 
-        <p>
-            My analysis focused on identifying financial
-            risks, inventory challenges, marketing inefficiencies,
-            and profitability improvement opportunities.
-        </p>
+    <!-- ANALYSIS 01: COMPANY VALUATION -->
 
-        <p>
-            I contributed these analytical findings to the
-            development of a revised business strategy
-            supported by measurable performance targets.
-        </p>
+    <details class="analysis-item">
 
-    </div>
+        <summary>
+
+            <span>
+
+                <span class="analysis-title">
+                    01. Company Valuation Trend
+                </span>
+
+                <span class="analysis-category">
+                    Financial Performance Analysis
+                </span>
+
+            </span>
+
+        </summary>
+
+        <div class="analysis-content">
+
+            <p>
+                Evaluating changes in company valuation
+                across the simulation to identify
+                financial deterioration and business risk.
+            </p>
+
+            <a href="./company-valuation.png"
+               target="_blank"
+               rel="noopener noreferrer">
+
+                <img
+                    class="analysis-image"
+                    src="./company-valuation.png"
+                    alt="Tableau visualization showing company valuation across 10 simulation rounds"
+                    loading="lazy"
+                >
+
+            </a>
+
+            <p class="image-caption">
+                Click the visualization to view it in full size.
+            </p>
+
+            <div class="analysis-insights">
+
+                <div class="insight-card">
+
+                    <h4>Key Finding</h4>
+
+                    <p>
+                        Company valuation declined from
+                        approximately €1.49 million in Round 1
+                        to €11,541 in Round 10, representing
+                        a decline of approximately 99.23%.
+                        Financial deterioration became
+                        particularly significant after Round 6.
+                    </p>
+
+                </div>
+
+                <div class="insight-card">
+
+                    <h4>Business Recommendation</h4>
+
+                    <p>
+                        Strengthen financial management by
+                        monitoring company valuation, cash flow,
+                        operating expenses, and bank loans
+                        after every simulation round.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </details>
+
+
+    <!-- ANALYSIS 02: INVENTORY STOCKOUTS -->
+
+    <details class="analysis-item">
+
+        <summary>
+
+            <span>
+
+                <span class="analysis-title">
+                    02. Complete Inventory Stockouts
+                </span>
+
+                <span class="analysis-category">
+                    Inventory &amp; Operations Analysis
+                </span>
+
+            </span>
+
+        </summary>
+
+        <div class="analysis-content">
+
+            <p>
+                Analyzing inventory availability across
+                simulation steps to identify stockout
+                patterns and replenishment challenges.
+            </p>
+
+            <a href="./inventory-stockouts.png"
+               target="_blank"
+               rel="noopener noreferrer">
+
+                <img
+                    class="analysis-image"
+                    src="./inventory-stockouts.png"
+                    alt="Tableau visualization showing complete inventory stockouts by simulation round"
+                    loading="lazy"
+                >
+
+            </a>
+
+            <p class="image-caption">
+                Click the visualization to view it in full size.
+            </p>
+
+            <div class="analysis-insights">
+
+                <div class="insight-card">
+
+                    <h4>Key Finding</h4>
+
+                    <p>
+                        Complete stockouts occurred during
+                        77 of 200 simulation steps, resulting
+                        in a complete stockout rate of 38.5%.
+                        Rounds 5 and 10 experienced complete
+                        stockouts throughout all 20 steps
+                        of each round.
+                    </p>
+
+                </div>
+
+                <div class="insight-card">
+
+                    <h4>Business Recommendation</h4>
+
+                    <p>
+                        Implement demand forecasting, safety
+                        stock, and proactive replenishment
+                        practices, with a proposed target of
+                        reducing complete stockouts to 5% or less.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <p class="note">
+                A complete stockout refers to a simulation
+                step with zero opening inventory.
+            </p>
+
+        </div>
+
+    </details>
+
+
+    <!-- ANALYSIS 03: MARKETING EXPENSES -->
+
+    <details class="analysis-item">
+
+        <summary>
+
+            <span>
+
+                <span class="analysis-title">
+                    03. Marketing Expense Trend
+                </span>
+
+                <span class="analysis-category">
+                    Marketing &amp; Cost Efficiency Analysis
+                </span>
+
+            </span>
+
+        </summary>
+
+        <div class="analysis-content">
+
+            <p>
+                Evaluating marketing expenditure patterns
+                to identify spending concentration and
+                opportunities for stronger budget management.
+            </p>
+
+            <a href="./marketing-expenses.png"
+               target="_blank"
+               rel="noopener noreferrer">
+
+                <img
+                    class="analysis-image"
+                    src="./marketing-expenses.png"
+                    alt="Tableau visualization showing marketing expenditure across simulation rounds"
+                    loading="lazy"
+                >
+
+            </a>
+
+            <p class="image-caption">
+                Click the visualization to view it in full size.
+            </p>
+
+            <div class="analysis-insights">
+
+                <div class="insight-card">
+
+                    <h4>Key Finding</h4>
+
+                    <p>
+                        Total marketing expenditure reached
+                        €55,560, with approximately 77.4%
+                        concentrated in Round 7 alone.
+                        Marketing expenses in that round
+                        exceeded gross profit by €30,872.
+                    </p>
+
+                </div>
+
+                <div class="insight-card">
+
+                    <h4>Business Recommendation</h4>
+
+                    <p>
+                        Establish a marketing budget of
+                        approximately 5% of revenue and
+                        prioritize campaigns for products
+                        with sufficient inventory and
+                        stronger profit margins.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </details>
+
+
+    <!-- ANALYSIS 04: GROSS PROFIT -->
+
+    <details class="analysis-item">
+
+        <summary>
+
+            <span>
+
+                <span class="analysis-title">
+                    04. Gross Profit by Round
+                </span>
+
+                <span class="analysis-category">
+                    Sales &amp; Profitability Analysis
+                </span>
+
+            </span>
+
+        </summary>
+
+        <div class="analysis-content">
+
+            <p>
+                Evaluating gross profitability across
+                simulation rounds to identify opportunities
+                for improved pricing and purchasing decisions.
+            </p>
+
+            <a href="./gross-profit.png"
+               target="_blank"
+               rel="noopener noreferrer">
+
+                <img
+                    class="analysis-image"
+                    src="./gross-profit.png"
+                    alt="Tableau visualization showing gross profit across 10 simulation rounds"
+                    loading="lazy"
+                >
+
+            </a>
+
+            <p class="image-caption">
+                Click the visualization to view it in full size.
+            </p>
+
+            <div class="analysis-insights">
+
+                <div class="insight-card">
+
+                    <h4>Key Finding</h4>
+
+                    <p>
+                        Despite generating €489,688 in revenue,
+                        the company achieved a gross profit
+                        of €61,348 and a gross profit margin
+                        of only 12.53%.
+                        Round 9 recorded negative gross profit.
+                    </p>
+
+                </div>
+
+                <div class="insight-card">
+
+                    <h4>Business Recommendation</h4>
+
+                    <p>
+                        Evaluate product-level profitability,
+                        optimize selling prices, and control
+                        purchasing costs, with a proposed
+                        gross profit margin target of at least 20%.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </details>
 
 </section>
 
@@ -707,7 +1288,7 @@ footer a {
 </section>
 
 
-<!-- METHODOLOGY -->
+<!-- ANALYTICAL METHODOLOGY -->
 
 <section>
 
@@ -727,6 +1308,7 @@ footer a {
 
         </article>
 
+
         <article class="card">
 
             <h3>02. Data Aggregation</h3>
@@ -739,29 +1321,33 @@ footer a {
 
         </article>
 
+
         <article class="card">
 
             <h3>03. Performance Analysis</h3>
 
             <p>
                 Evaluated key business indicators to
-                identify operational inefficiencies
-                and financial performance challenges.
+                identify operational inefficiencies,
+                financial risks, and profitability challenges.
             </p>
 
         </article>
+
 
         <article class="card">
 
             <h3>04. Dashboard Development</h3>
 
             <p>
-                Developed Tableau visualizations,
-                calculated fields, and parameter-based
+                Developed four Tableau visualizations
+                and a consolidated dashboard with
+                calculated fields and parameter-based
                 round filtering.
             </p>
 
         </article>
+
 
         <article class="card">
 
@@ -774,6 +1360,7 @@ footer a {
             </p>
 
         </article>
+
 
         <article class="card">
 
@@ -792,107 +1379,77 @@ footer a {
 </section>
 
 
-<!-- KEY FINDINGS -->
+<!-- KEY BUSINESS FINDINGS -->
 
 <section>
 
     <h2>Key Business Findings</h2>
 
-    <div class="finding">
+    <div class="findings-summary">
 
-        <h3>Declining Company Valuation</h3>
+        <ul>
 
-        <p>
-            Company valuation declined from approximately
-            €1.49 million in Round 1 to €11,541 in Round 10,
-            representing a decline of approximately 99.23%.
-        </p>
+            <li>
+                <strong>Financial instability:</strong>
+                The substantial decline in company valuation
+                highlighted the need for stronger financial
+                monitoring and expenditure controls.
+            </li>
 
-        <p>
-            The significant deterioration after Round 6
-            highlighted the need for stronger financial
-            management and performance monitoring.
-        </p>
+            <li>
+                <strong>Inventory inefficiencies:</strong>
+                Frequent complete stockouts created a
+                significant risk of missed sales opportunities.
+            </li>
 
-    </div>
+            <li>
+                <strong>Marketing inefficiencies:</strong>
+                Concentrated marketing expenditure placed
+                additional pressure on financial performance.
+            </li>
 
+            <li>
+                <strong>Profitability challenges:</strong>
+                Weak gross margins highlighted opportunities
+                to improve pricing and purchasing decisions.
+            </li>
 
-    <div class="finding">
-
-        <h3>Inventory Availability Challenges</h3>
-
-        <p>
-            Complete stockouts occurred during 77 of
-            200 simulation steps, resulting in a
-            complete stockout rate of 38.5%.
-        </p>
-
-        <p>
-            Rounds 5 and 10 experienced complete stockouts
-            throughout all simulation steps, creating
-            a significant risk of missed sales opportunities.
-        </p>
-
-    </div>
-
-
-    <div class="finding">
-
-        <h3>Inefficient Marketing Expenditure</h3>
-
-        <p>
-            Total marketing expenses reached €55,560,
-            with approximately 77.4% of expenditure
-            occurring during Round 7 alone.
-        </p>
-
-        <p>
-            Marketing expenditure in Round 7 exceeded
-            gross profit by €30,872, highlighting the
-            importance of stronger expenditure controls.
-        </p>
-
-    </div>
-
-
-    <div class="finding">
-
-        <h3>Weak Gross Profitability</h3>
-
-        <p>
-            Despite generating €489,688 in revenue,
-            the company achieved a gross profit margin
-            of only 12.53%.
-        </p>
-
-        <p>
-            Negative gross profit in Round 9 further
-            highlighted opportunities to improve pricing
-            and purchasing decisions.
-        </p>
+        </ul>
 
     </div>
 
 </section>
 
 
-<!-- STRATEGIC RECOMMENDATIONS -->
+<!-- STRATEGIC RECOVERY PLAN -->
 
 <section>
 
     <h2>Strategic Recovery Plan</h2>
 
+    <p>
+        Based on the analytical findings, the proposed
+        recovery strategy focused on four interconnected
+        areas of business performance.
+    </p>
+
     <div class="card-grid">
+
 
         <article class="card">
 
             <h3>Inventory Management</h3>
 
             <ul>
+
                 <li>Forecast customer demand.</li>
+
                 <li>Maintain appropriate safety stock.</li>
+
                 <li>Implement proactive replenishment.</li>
+
                 <li>Monitor inventory availability.</li>
+
             </ul>
 
         </article>
@@ -903,9 +1460,20 @@ footer a {
             <h3>Marketing Efficiency</h3>
 
             <ul>
-                <li>Limit spending to approximately 5% of revenue.</li>
-                <li>Prioritize products with sufficient inventory.</li>
-                <li>Focus on stronger profit margins.</li>
+
+                <li>
+                    Limit spending to approximately
+                    5% of revenue.
+                </li>
+
+                <li>
+                    Prioritize products with sufficient inventory.
+                </li>
+
+                <li>
+                    Focus on products with stronger profit margins.
+                </li>
+
             </ul>
 
         </article>
@@ -916,10 +1484,15 @@ footer a {
             <h3>Pricing &amp; Purchasing</h3>
 
             <ul>
+
                 <li>Evaluate product-level profitability.</li>
+
                 <li>Adjust selling prices when necessary.</li>
+
                 <li>Control purchasing costs.</li>
+
                 <li>Improve gross profit margins.</li>
+
             </ul>
 
         </article>
@@ -930,10 +1503,15 @@ footer a {
             <h3>Financial Management</h3>
 
             <ul>
+
                 <li>Monitor cash flow and working capital.</li>
+
                 <li>Evaluate bank loans and operating expenses.</li>
+
                 <li>Track company valuation after every round.</li>
+
                 <li>Prioritize sustainable profitability.</li>
+
             </ul>
 
         </article>
@@ -943,11 +1521,17 @@ footer a {
 </section>
 
 
-<!-- PROPOSED TARGETS -->
+<!-- PROPOSED PERFORMANCE TARGETS -->
 
 <section>
 
     <h2>Proposed Performance Targets</h2>
+
+    <p>
+        Established measurable objectives to guide
+        strategic decision-making during a subsequent
+        simulation attempt.
+    </p>
 
     <div class="table-wrapper">
 
@@ -956,9 +1540,19 @@ footer a {
             <thead>
 
                 <tr>
-                    <th scope="col">Performance Indicator</th>
-                    <th scope="col">Initial Performance</th>
-                    <th scope="col">Proposed Target</th>
+
+                    <th scope="col">
+                        Performance Indicator
+                    </th>
+
+                    <th scope="col">
+                        Initial Performance
+                    </th>
+
+                    <th scope="col">
+                        Proposed Target
+                    </th>
+
                 </tr>
 
             </thead>
@@ -1018,6 +1612,7 @@ footer a {
 
     <div class="card-grid">
 
+
         <article class="card">
 
             <div class="phase">PHASE 01</div>
@@ -1067,7 +1662,7 @@ footer a {
 </section>
 
 
-<!-- SKILLS -->
+<!-- SKILLS DEMONSTRATED -->
 
 <section>
 
@@ -1076,17 +1671,34 @@ footer a {
     <div class="skill-tags">
 
         <span class="skill">Tableau</span>
+
         <span class="skill">Microsoft Excel</span>
+
         <span class="skill">ERPsim</span>
+
         <span class="skill">Business Analysis</span>
+
         <span class="skill">Financial Analysis</span>
+
         <span class="skill">Data Visualization</span>
+
         <span class="skill">Data Preparation</span>
+
+        <span class="skill">Dashboard Development</span>
+
+        <span class="skill">KPI Analysis</span>
+
         <span class="skill">Inventory Management</span>
+
         <span class="skill">Marketing Analysis</span>
+
         <span class="skill">Business Intelligence</span>
+
         <span class="skill">Strategic Planning</span>
+
         <span class="skill">Team Collaboration</span>
+
+        <span class="skill">Business Communication</span>
 
     </div>
 
@@ -1099,26 +1711,33 @@ footer a {
 
     <h2>Key Takeaway</h2>
 
-    <p>
-        This project demonstrated that revenue growth
-        alone does not guarantee business success.
-        Effective business management requires a balance
-        between inventory availability, marketing efficiency,
-        pricing decisions, profitability, and financial stability.
-    </p>
+    <div class="takeaway">
 
-    <p>
-        Through independent analytical work within a
-        collaborative business simulation, I strengthened
-        my ability to transform complex business data
-        into practical recommendations and measurable
-        strategic objectives.
-    </p>
+        <h3>
+            Revenue Alone Does Not Guarantee Business Success.
+        </h3>
+
+        <p>
+            This project demonstrated the importance of
+            balancing inventory availability, marketing
+            efficiency, pricing decisions, profitability,
+            and financial stability.
+        </p>
+
+        <p>
+            Through independent analytical work within a
+            collaborative business simulation, I strengthened
+            my ability to transform complex business data
+            into practical recommendations and measurable
+            strategic objectives.
+        </p>
+
+    </div>
 
 </section>
 
 
-<!-- ATTRIBUTION -->
+<!-- ACADEMIC ATTRIBUTION -->
 
 <section>
 
@@ -1128,9 +1747,13 @@ footer a {
         This project was completed as part of an academic
         ERPsim business simulation at Rowan University.
         The simulation dataset was provided by the course
-        instructor. Business simulation activities were
-        completed collaboratively, while the Excel analysis
-        and Tableau dashboard development were independently
+        instructor.
+    </p>
+
+    <p class="note">
+        Business simulation activities were completed
+        collaboratively, while the Excel analysis and
+        Tableau dashboard development were independently
         completed by Praju Dahal.
     </p>
 
@@ -1184,13 +1807,25 @@ footer a {
 
 <footer>
 
-    <p>Praju Dahal | Professional Portfolio</p>
+    <p>
+        &copy; 2026 Praju Dahal |
+        Professional Portfolio
+    </p>
 
-    <a href="./index.html">
-        Return to Homepage
-    </a>
+    <p>
+        Business • Technology • Analytics
+    </p>
+
+    <p style="margin-top:12px;">
+
+        <a href="./index.html">
+            Return to Homepage
+        </a>
+
+    </p>
 
 </footer>
+
 
 </body>
 
