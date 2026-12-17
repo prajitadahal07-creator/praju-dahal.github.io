@@ -103,10 +103,11 @@ nav {
 .hero-container {
     max-width: 1150px;
     margin: auto;
-    display: grid;
-    grid-template-columns: 1.6fr 1fr;
-    align-items: center;
-    gap: 60px;
+    display: block;
+}
+
+.hero-content {
+    max-width: 850px;
 }
 
 .eyebrow {
@@ -688,18 +689,6 @@ footer a {
         </div>
 
 
-        <!-- PROFILE PHOTO -->
-
-        <div class="profile-container">
-
-            <img
-                class="profile-photo"
-                src="./profile.jpg"
-                alt="Professional portrait of Praju Dahal"
-                onerror="this.parentElement.hidden=true; this.closest('.hero-container').style.gridTemplateColumns='1fr';"
-            >
-
-        </div>
 
     </div>
 
