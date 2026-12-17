@@ -350,6 +350,7 @@ section p {
 
 
 /* SKILLS */
+      
 
 .skills-grid {
     display: grid;
@@ -608,6 +609,50 @@ footer a {
     }
 
 }
+      
+/* SKILLS & COMPETENCIES */
+
+.competency-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+    margin-top: 25px;
+}
+
+.competency-card {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-left: 4px solid #0d9488;
+    border-radius: 8px;
+    padding: 24px;
+}
+
+.competency-card h3 {
+    color: #0f766e;
+    font-size: 18px;
+    margin: 0 0 12px;
+}
+
+.competency-card p {
+    color: #475569;
+    font-size: 15px;
+    line-height: 1.9;
+    margin: 0;
+}
+
+@media (max-width: 700px) {
+
+    .competency-grid {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .competency-card {
+        padding: 20px;
+    }
+
+}
+
 
 </style>
 
@@ -869,110 +914,63 @@ footer a {
 
 <!-- PROFESSIONAL AND TECHNICAL SKILLS -->
 
+<!-- SKILLS & COMPETENCIES -->
+
 <section id="skills">
 
     <h2>Skills &amp; Competencies</h2>
 
-    <p class="section-description">
+    <div class="competency-grid">
 
-        A combination of technical knowledge,
-        business understanding, enterprise systems
-        experience, and analytical problem-solving.
+        <div class="competency-card">
 
-    </p>
+            <h3>Enterprise Systems &amp; HRIS</h3>
 
-    <div class="skills-grid">
+            <p>
+                Oracle HCM Cloud · Redwood UI ·
+                Visual Builder Studio · ServiceNow · ERPsim
+            </p>
 
+        </div>
 
-        <!-- ENTERPRISE SYSTEMS -->
+        <div class="competency-card">
 
-        <article class="skill-card">
+            <h3>Data Analytics &amp; BI</h3>
 
-            <h3>Enterprise Systems</h3>
+            <p>
+                Power BI · Tableau · Microsoft Excel ·
+                Power Query · DAX · Data Modeling
+            </p>
 
-            <div class="skill-tags">
+        </div>
 
-                <span>Oracle HCM Cloud</span>
-                <span>Redwood UI</span>
-                <span>Visual Builder Studio</span>
-                <span>ServiceNow</span>
-                <span>SharePoint</span>
-                <span>Jira</span>
-                <span>ERPsim</span>
-
-            </div>
-
-        </article>
-
-
-        <!-- ANALYTICS -->
-
-        <article class="skill-card">
-
-            <h3>Analytics &amp; Business Intelligence</h3>
-
-            <div class="skill-tags">
-
-                <span>Microsoft Power BI</span>
-                <span>Tableau</span>
-                <span>Microsoft Excel</span>
-                <span>Power Query</span>
-                <span>DAX</span>
-                <span>Data Modeling</span>
-                <span>Data Visualization</span>
-                <span>Dashboard Development</span>
-                <span>Reporting</span>
-
-            </div>
-
-        </article>
-
-
-        <!-- PROGRAMMING -->
-
-        <article class="skill-card">
+        <div class="competency-card">
 
             <h3>Programming &amp; Databases</h3>
 
-            <div class="skill-tags">
+            <p>
+                SQL · Python · Java · Relational Databases
+            </p>
 
-                <span>SQL</span>
-                <span>Python</span>
-                <span>Java</span>
-                <span>Relational Databases</span>
+        </div>
 
-            </div>
+        <div class="competency-card">
 
-        </article>
+            <h3>Business &amp; Professional Competencies</h3>
 
+            <p>
+                Business Analysis · Data Governance ·
+                Process Improvement · Strategic Planning ·
+                Technical Documentation · Collaboration
+            </p>
 
-        <!-- BUSINESS SYSTEMS -->
-
-        <article class="skill-card">
-
-            <h3>Business &amp; Operations</h3>
-
-            <div class="skill-tags">
-
-                <span>Business Analysis</span>
-                <span>HRIS Administration</span>
-                <span>Data Governance</span>
-                <span>Access Provisioning</span>
-                <span>Technical Documentation</span>
-                <span>Service Request Management</span>
-                <span>Financial Analysis</span>
-                <span>Inventory Analysis</span>
-                <span>Strategic Planning</span>
-                <span>Standard Operating Procedures</span>
-
-            </div>
-
-        </article>
-
+        </div>
 
     </div>
 
 </section>
+
+
 
 
 <!-- ACHIEVEMENTS AND PROFESSIONAL DEVELOPMENT -->
